@@ -1283,6 +1283,16 @@ function copyText(t,note){if(navigator.clipboard&&navigator.clipboard.writeText)
 
 /* ================= NAV / VIEWS ================= */
 const TOOLS=[
+ {id:'textimage',name:'Text to Image',desc:'Turn words into a PNG image — quotes, posts & covers',icon:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M3 17l5-4 4 3 3-2 6 4"/>'},
+ {id:'speech',name:'Speech to Text',desc:'Speak and see your words typed live — free voice typing',icon:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/>'},
+ {id:'editor',name:'Online Text Editor',desc:'Free notepad with word count, TXT & Word download',icon:'<path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19l-4 1z"/>'},
+ {id:'summary',name:'Text Summarizer',desc:'Shorten long articles & essays into key sentences',icon:'<path d="M4 6h16M4 10h16M4 14h10M4 18h7"/>'},
+ {id:'citation',name:'Citation Generator',desc:'APA, MLA & Chicago citations for books, sites & journals',icon:'<path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5M9 13h7M9 17h7"/>'},
+ {id:'invisible',name:'Invisible Character',desc:'Copy blank text & invisible characters in one click',icon:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 12h.01M12 12h.01M16 12h.01"/>'},
+ {id:'smalltext',name:'Small Text Generator',desc:'Small caps, superscript & tiny text for bios and captions',icon:'<path d="M3 19L7 7l4 12M4.6 15h4.8"/><circle cx="17" cy="16.5" r="2.6"/>'},
+ {id:'bintotext',name:'Binary to Text Converter',desc:'Decode 8-bit binary code back into plain text',icon:'<path d="M4 7h10M4 12h16M4 17h7"/><path d="M17 15l4 3-4 3"/>'},
+ {id:'bin',name:'Text to Binary Converter',desc:'Turn text into 8-bit binary code — and decode it back',icon:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h2M7 13h2M7 17h2M13 9h4M13 13h4M13 17h4"/>'},
+ {id:'case',name:'Case Converter',desc:'UPPERCASE, lowercase, Title Case & Sentence case in one click',icon:'<path d="M4 19L8.5 5l4.5 14M5.6 15h5.8"/><path d="M15.5 19v-8M15.5 11h4.5M20 19v-8"/>'},
  {id:'compressor',name:'Bulk Image Compressor',desc:'Shrink JPG, PNG & WebP in bulk',icon:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M3 17l5-4 4 3 3-2 6 4"/><path d="M17 3l4 4M21 3l-4 4"/>'},
  {id:'pdf',name:'PDF Merger & Converter',desc:'Merge, reorder, images & text to PDF',icon:'<path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5"/><path d="M9 13h7M9 17h7"/>'},
  {id:'thumbnail',name:'YouTube HD Thumbnail & Tags',desc:'Design thumbnails, titles & SEO tags',icon:'<rect x="2.5" y="8" width="13" height="11" rx="2.5"/><path d="M15.5 8V6A2.5 2.5 0 0 1 18 3.5h1A2.5 2.5 0 0 1 21.5 6v7A2.5 2.5 0 0 1 19 15.5h-3.5"/>'},
@@ -1292,13 +1302,14 @@ const TOOLS=[
  {id:'palette',name:'Image Color Palette Picker',desc:'Dominant colors, HEX / RGB / HSL',icon:'<circle cx="12" cy="12" r="9"/><circle cx="8.5" cy="10" r="1.3"/><circle cx="12" cy="7.5" r="1.3"/><circle cx="15.5" cy="10.5" r="1.3"/><path d="M12 21c4 0 1.5-3 3.5-3.5"/>'},
  {id:'counter',name:'Word & Script Counter',desc:'Words, reading & voiceover timing',icon:'<path d="M5 3h14v18H5z"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/>'},
 ];
-const TOOL_SLUGS={agent:'/ai-agent-builder/',compressor:'/compress-images/',pdf:'/merge-pdf/',thumbnail:'/youtube-thumbnail-maker/',invoice:'/invoice-generator/',safezone:'/reels-safe-zone-checker/',qr:'/qr-code-generator/',palette:'/color-palette-generator/',counter:'/word-counter/',currency:'/currency-converter/'};
+const TOOL_SLUGS={agent:'/ai-agent-builder/',compressor:'/compress-images/',pdf:'/merge-pdf/',thumbnail:'/youtube-thumbnail-maker/',invoice:'/invoice-generator/',safezone:'/reels-safe-zone-checker/',qr:'/qr-code-generator/',palette:'/color-palette-generator/',counter:'/word-counter/',currency:'/currency-converter/',case:'/uppercase-to-lowercase/',bin:'/text-to-binary/',bintotext:'/binary-to-text/',smalltext:'/small-text-generator/',invisible:'/invisible-character/',citation:'/citation-generator/',summary:'/text-summarizer/',editor:'/online-text-editor/',speech:'/speech-to-text/',textimage:'/text-to-image/'};
 const CATS=[
  {id:'ai',name:'AI Tools',tag:'Build a custom AI agent for your business — no coding, no API key.',tools:['agent']},
  {id:'images',name:'Images Editing Tools',tag:'Compress images and pull color palettes — free, in your browser.',tools:['compressor','palette']},
  {id:'pdf',name:'Online PDF Tools',tag:'Merge PDFs and create professional invoices that get paid.',tools:['pdf','invoice']},
  {id:'creator',name:'Creator Tools',tag:'Thumbnails, safe zones and QR codes for YouTube and social.',tools:['thumbnail','safezone','qr']},
  {id:'text',name:'Text Tools',tag:'Count words and time your voiceover like a pro.',tools:['counter']},
+ {id:'text-analysis',name:'Text Analysis Tools',tag:'Convert, encode and format text — free tools that run in your browser.',tools:['case','bin','bintotext','smalltext','invisible','citation','summary','editor','speech','textimage']},
  {id:'finance',name:'Finance Tools',tag:'Live exchange rates for freelancers, travelers and online sellers.',tools:['currency']}
 ];
 const grid=$('#toolGrid');
@@ -1320,6 +1331,16 @@ CATS.forEach(c=>{
 });
 
 const TOOL_META={
+ textimage:{t:'Text to Image — Turn Text into a PNG Image Online Free | Belvoria',d:'Free text to image tool: turn words into a PNG image with your font, size, colors and background. Download in one click — no sign-up, no watermark.'},
+ speech:{t:'Speech to Text — Free Online Voice to Text Converter | Belvoria',d:'Free speech to text: speak and see your words typed live (Chrome), or type and paste as a fallback. Download the transcript as TXT — no sign-up, no upload.'},
+ editor:{t:'Online Text Editor — Free Notepad with Word Count & Download | Belvoria',d:'Free online text editor: write and edit text with live word count, then download as TXT or Word (.doc) or print. No sign-up, no install — your text stays in your browser.'},
+ summary:{t:'Text Summarizer — Summarize Articles & Essays Online Free | Belvoria',d:'Free text summarizer: turn long articles and essays into short summaries with extractive sentence ranking. Choose the length, copy in one click — no sign-up.'},
+ citation:{t:'Citation Generator — Free APA, MLA & Chicago Citations | Belvoria',d:'Free citation generator: create APA 7th, MLA 9th and Chicago citations for books, websites and journal articles. Copy in one click — no sign-up.'},
+ invisible:{t:'Invisible Character — Copy Blank Text & Invisible Characters | Belvoria',d:'Free invisible character tool: copy blank text (U+3164, zero-width space, braille blank) for usernames, bios and messages. One click to copy — no sign-up.'},
+ smalltext:{t:'Small Text Generator — Tiny, Superscript & Small Caps Text | Belvoria',d:'Free small text generator: turn normal text into small caps, superscript, subscript, circled and fullwidth text for bios, captions and usernames. Copy in one click.'},
+ bintotext:{t:'Binary to Text Converter — Decode Binary Code to Text Online | Belvoria',d:'Free binary to text converter: decode 8-bit binary code back into readable text (UTF-8). Paste binary with or without spaces — no sign-up, no upload.'},
+ bin:{t:'Text to Binary Converter — Encode Text to Binary Code Online | Belvoria',d:'Free text to binary converter: turn any text into 8-bit binary code (UTF-8) and decode it back. No sign-up, no upload — everything runs in your browser.'},
+ case:{t:'Case Converter — Uppercase to Lowercase, Title Case & Sentence Case | Belvoria',d:'Free case converter: change text to UPPERCASE, lowercase, Title Case or Sentence Case online. No upload, no sign-up — your text never leaves your browser.'},
  compressor:{t:'Bulk Image Compressor — Compress Images Online Free | Belvoria',d:'Free bulk image compressor: compress JPG, PNG & WebP online, or compress an image to 100 KB, 200 KB or 50 KB. No upload, no sign-up, no watermark — files never leave your device.'},
  pdf:{t:'Merge PDF Online Free — Combine PDFs, Images & Text | Belvoria',d:'Merge PDF files online free without uploading: combine PDFs in your order, convert images to PDF or text to PDF. No sign-up, no watermark, no daily limit.'},
  thumbnail:{t:'YouTube Thumbnail Maker & Tags Generator — Free, No Watermark | Belvoria',d:'Free YouTube thumbnail maker (1280×720, no watermark) plus a tags generator with a 500-character counter and Fit to 500. Titles, descriptions and tags in one free tool.'},

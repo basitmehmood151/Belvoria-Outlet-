@@ -1,0 +1,16 @@
+# Belvoria Creator Suite
+
+> Free online creator tools — AI Agent Builder, image compressor, PDF merger, YouTube thumbnail & tags, invoice maker, Reels safe-zone checker, QR studio, color palette picker, word counter, and currency converter. No sign-up, no watermark. Files are processed in the browser.
+
+## Tools
+
+- [AI Agent Builder](https://belvoriaoutlet.shop/ai-agent-builder/): Describe an AI agent in plain words and get a full system prompt and knowledge base for WhatsApp, Telegram, Messenger, Instagram, or your website. Free, no sign-up.
+- [Bulk Image Compressor](https://belvoriaoutlet.shop/compress-images/): Compress images in bulk to WebP, JPEG, or PNG, with a target file-size mode. Free, no sign-up.
+- [PDF Merger & Converter](https://belvoriaoutlet.shop/merge-pdf/): Merge multiple PDFs and convert between PDF and images. Free, no sign-up.
+- [YouTube HD Thumbnail & Tags](https://belvoriaoutlet.shop/youtube-thumbnail-maker/): Generate YouTube titles, descriptions, tags, and HD thumbnails. Free, no sign-up.
+- [Freelance PDF Invoice Maker](https://belvoriaoutlet.shop/invoice-generator/): Create professional PDF invoices in 150+ currencies. Free, no sign-up.
+- [Reels & Shorts Safe-Zone Checker](https://belvoriaoutlet.shop/reels-safe-zone-checker/): Check whether text and UI are inside the safe zone on Reels, Shorts, and TikTok. Free, no sign-up.
+- [Custom QR Code Studio](https://belvoriaoutlet.shop/qr-code-generator/): Create QR codes, read QR codes from images, and build UTM links. Free, no sign-up.
+- [Image Color Palette Picker](https://belvoriaoutlet.shop/color-palette-generator/): Extract color palettes from any image with WCAG contrast checks. Free, no sign-up.
+- [Word & Script Counter](https://belvoriaoutlet.shop/word-counter/): Count words and characters, check keyword density and readability. Free, no sign-up.
+- [Universal Currency Converter](https://belvoriaoutlet.shop/currency-converter/): Convert between 150+ currencies with live rates and a 30-day chart. Free, no sign-up.

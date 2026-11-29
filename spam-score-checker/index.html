@@ -3453,7 +3453,7 @@ function bvValidDomain(v){
     var indexed=null, idxErr=null;
     try{
       var ix=await bvCall('/api/indexcheck?url='+encodeURIComponent(u));
-      indexed=!!(ix&&ix.indexed);
+      indexed=!!(ix&&ix.found);
     }catch(e){ idxErr=e.message||'The index check could not run.'; }
     flag('Not in the public index',indexed===false,indexed===null?('Could not be checked'+(idxErr?' — '+idxErr:'.')):(indexed?'The page is in the public web index.':'The page was not found in the public web index.'));
     // 4. Very young domain

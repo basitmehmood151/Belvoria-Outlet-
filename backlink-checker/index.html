@@ -3427,7 +3427,7 @@ function bvValidDomain(v){
     var idxNote='', indexed=null;
     try{
       var ix=await bvCall('/api/indexcheck?url='+encodeURIComponent('https://'+d+'/'));
-      indexed=!!(ix&&ix.indexed);
+      indexed=!!(ix&&ix.found);
       if(ix&&ix.index) idxNote='Index: '+ix.index+'.';
     }catch(e){
       idxNote=e.message||'The index check could not be run.';

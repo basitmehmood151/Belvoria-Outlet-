@@ -3446,7 +3446,7 @@ function bvValidDomain(v){
     var indexed=null, idxErr=null;
     try{
       var ix=await bvCall('/api/indexcheck?url='+encodeURIComponent('https://'+d+'/'));
-      indexed=!!(ix&&ix.indexed);
+      indexed=!!(ix&&ix.found);
     }catch(e){ idxErr=e.message||'The index check could not run.'; }
     var ptsAge=agePoints(ageYears), ptsRank=rankPoints(trancoRank),
         ptsHttps=httpsOk?10:0, ptsIdx=indexed?20:0, ptsReg=registrar?10:0;

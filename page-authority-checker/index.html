@@ -3451,7 +3451,7 @@ function bvValidDomain(v){
     var indexed=null, idxErr=null;
     try{
       var ix=await bvCall('/api/indexcheck?url='+encodeURIComponent(u));
-      indexed=!!(ix&&ix.indexed);
+      indexed=!!(ix&&ix.found);
     }catch(e){ idxErr=e.message||'The index check could not run.'; }
     var html=pasted||'', htmlNote='';
     if(!html){

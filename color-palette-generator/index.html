@@ -16,7 +16,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4156469477788036" crossorigin="anonymous"></script>
 <title>Color Palette Generator from Image — Extract Colors Free</title>
-<meta name="description" content="Extract a color palette from any image free: dominant colors with % share, HEX/RGB/HSL, WCAG contrast checker and Tailwind export. No upload." />
+<meta name="description" content="Get a color palette from a photo or image free: dominant colors with % share, HEX/RGB/HSL, WCAG contrast checker and Tailwind export. No upload." />
 <meta name="keywords" content="color palette generator from image, extract color palette from image, color palette from logo, image color picker, palette generator no upload" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="author" content="Belvoria" />
@@ -24,12 +24,12 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Belvoria Creator Suite" />
 <meta property="og:title" content="Color Palette Generator from Image — Extract Colors Free" />
-<meta property="og:description" content="Extract a color palette from any image free: dominant colors with % share, HEX/RGB/HSL, WCAG contrast checker and Tailwind export. No upload." />
+<meta property="og:description" content="Get a color palette from a photo or image free: dominant colors with % share, HEX/RGB/HSL, WCAG contrast checker and Tailwind export. No upload." />
 <meta property="og:url" content="https://belvoriaoutlet.shop/color-palette-generator/" />
 <meta property="og:image" content="https://belvoriaoutlet.shop/assets/logo.svg" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="Color Palette Generator from Image — Extract Colors Free" />
-<meta name="twitter:description" content="Extract a color palette from any image free: dominant colors with % share, HEX/RGB/HSL, WCAG contrast checker and Tailwind export. No upload." />
+<meta name="twitter:description" content="Get a color palette from a photo or image free: dominant colors with % share, HEX/RGB/HSL, WCAG contrast checker and Tailwind export. No upload." />
 <meta name="twitter:image" content="https://belvoriaoutlet.shop/assets/logo.svg" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -473,6 +473,30 @@ nav.main a{padding:8px 10px;font-size:13.5px}
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "No — extraction runs entirely in your browser. Nothing is sent to a server."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get a color palette from a photo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Drop the photo above — the tool extracts its dominant colors with their percentage share. Click a swatch to copy its HEX, or click the photo to sample one exact pixel, then export the palette."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this an AI color palette generator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — it samples the pixels of your image and groups similar colors, so the palette comes from the photo itself. There is no AI model and no sign-up, and your image never leaves your browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I generate a color palette from an image on my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — the tool works on phone and desktop. Upload a photo from your camera roll and the palette is extracted in your browser."
           }
         }
       ]
@@ -1120,9 +1144,11 @@ nav.main a{padding:8px 10px;font-size:13.5px}
     <div class="updated">Updated November 2026 · Guide</div>
     <h2>How to Pull a Color Palette From Any Image</h2>
   <table><tr><th colspan="2">Quick facts</th></tr><tr><td><b>Type</b></td><td>Image tool — color palettes from any image</td></tr><tr><td><b>Output</b></td><td>Dominant colors with HEX, RGB and HSL</td></tr><tr><td><b>Extras</b></td><td>WCAG contrast checks, one-click copy</td></tr><tr><td><b>Use it for</b></td><td>Websites, logos, painting, Procreate</td></tr><tr><td><b>Price</b></td><td>100% Free — no sign-up, no upload</td></tr><tr><td><b>Privacy</b></td><td>Images never leave your device</td></tr></table>
-    <div class="short-answer"><p><b>Short answer:</b> Drop any image above and the tool extracts its dominant colors with their percentage share of the image. Click a swatch to copy its HEX, click the image to sample one exact pixel, then export the palette as CSS variables, a Tailwind config or a PNG. Your image is never uploaded.</p></div>
+    <div class="short-answer"><p><b>Short answer:</b> Drop any photo or image above and the tool extracts its dominant colors with their percentage share of the image. Click a swatch to copy its HEX, click the image to sample one exact pixel, then export the palette as CSS variables, a Tailwind config or a PNG. Your image is never uploaded.</p></div>
     <p>Great design often starts with a photograph: a sunset becomes a brand palette, a product shot becomes a website theme. Extracting the dominant colors from an image gives you a harmonious palette automatically — because the colors already work together in real life. Unlike most extractors, this one also tells you how much of the image each color covers, checks your text contrast against WCAG accessibility rules, and exports developer-ready formats.</p>
-    <h3>How it works: the algorithm in plain language</h3>
+    <h3>How to get a color palette from a photo</h3>
+  <p>Drop any photo above — a sunset, a product shot, a room, a logo — and the tool extracts its dominant colors with their percentage share of the photo. Click a swatch to copy its HEX, or click the photo itself to sample one exact pixel, then export the palette as CSS variables, a Tailwind config or a PNG strip.</p>
+  <h3>How it works: the algorithm in plain language</h3>
     <p>The image is sampled pixel by pixel, colors are rounded into buckets (a technique related to median-cut quantization), and the buckets are ranked by how many pixels they hold. The biggest buckets become your palette, and each color's share of the sampled pixels becomes its percentage. That is why the first swatch is the color a viewer would say the image "is" — a sky, a wall, a product's body.</p>
     <h3>Reading a color: HEX, RGB and HSL</h3>
     <ul><li><b>HEX</b> (like #7C3AED) is the web standard — use it in CSS, design tools and brand guides.</li><li><b>RGB</b> describes the red, green and blue light values (0–255) — used in code and image editing.</li><li><b>HSL</b> (hue, saturation, lightness) is the human-friendly one: keep the hue, adjust lightness to create matching shades and tints.</li></ul>
@@ -1132,7 +1158,9 @@ nav.main a{padding:8px 10px;font-size:13.5px}
     <p>Logos on transparent PNGs work well: sample the logo mark directly with the pixel picker to get its exact brand HEX, then use the dominant colors of a product photo or office shot to build the supporting palette around it. Prepare a large or messy image first with the <a href="/compress-images/">image compressor</a> if you need a smaller working copy.</p>
     <h3>From image to website: roles that work</h3>
     <ul><li><b>Primary:</b> the dominant color — headers, key buttons, brand moments.</li><li><b>Accent:</b> the most saturated color — links, highlights, calls to action. Use sparingly.</li><li><b>Backgrounds:</b> the lightest swatch (or a tint of the dominant) keeps pages calm.</li><li><b>Text:</b> the darkest swatch usually beats pure black for a designed feel — verify it passes WCAG AA (4.5:1) on your background.</li></ul>
-    <h3>For painters and Procreate artists</h3>
+    <h3>How to use your palette</h3>
+  <p>Use the dominant color for headers and key buttons, the most saturated color sparingly as an accent, and the lightest swatch for backgrounds. Export CSS variables or a Tailwind config for a website, save the PNG strip in your brand kit, and reuse the same palette across social posts and slides — consistent color is the cheapest form of brand recognition.</p>
+  <h3>For painters and Procreate artists</h3>
     <p>A photo palette is a mixing shortcut: extract the palette from your reference photo, note each color's HEX and share, and mix toward those proportions — the biggest share is your base, the smallest is your accent. In Procreate, recreate the swatches from the HEX values and save them as a palette for the piece.</p>
     <h3>Pro tips</h3>
     <ul><li>Build around one dominant color, one accent, and neutrals — five-plus competing colors is the most common beginner mistake.</li><li>Check contrast before you commit: light text on mid-tone colors fails accessibility. The WCAG table above does the math for you.</li><li>Save palettes per project. Consistent color is the cheapest form of brand recognition.</li><li>Harmonies from one color: complementary (opposite hue), analogous (neighbouring hues) and triadic (three hues 120° apart) all start from a single extracted HEX.</li></ul>
@@ -1143,7 +1171,10 @@ nav.main a{padding:8px 10px;font-size:13.5px}
     <b>Can I extract a palette from a logo?</b><p>Yes — logos, including transparent PNGs, work. Use the pixel picker on the mark itself for the exact brand color.</p>
     <b>What formats can I export?</b><p>HEX/RGB/HSL values, the palette as text, CSS variables, a Tailwind config snippet, and a PNG palette strip.</p>
     <b>How many colors should a palette have?</b><p>For a website or brand, 4–8 is the practical range: one primary, one accent, neutrals and a text color. The tool can extract up to 16 for detailed artwork references.</p>
-    <b>Is my image uploaded anywhere?</b><p>No — extraction runs entirely in your browser. Nothing is sent to a server, so client artwork and unreleased product shots stay private.</p></div>
+    <b>Is my image uploaded anywhere?</b><p>No — extraction runs entirely in your browser. Nothing is sent to a server, so client artwork and unreleased product shots stay private.</p>
+    <b>How do I get a color palette from a photo?</b><p>Drop the photo above — the tool extracts its dominant colors with their percentage share. Click a swatch to copy its HEX, or click the photo to sample one exact pixel, then export the palette.</p>
+    <b>Is this an AI color palette generator?</b><p>No — it samples the pixels of your image and groups similar colors, so the palette comes from the photo itself. There is no AI model and no sign-up, and your image never leaves your browser.</p>
+    <b>Can I generate a color palette from an image on my phone?</b><p>Yes — the tool works on phone and desktop. Upload a photo from your camera roll and the palette is extracted in your browser.</p></div>
     <div class="reltools"><h3>Related tools</h3><div class="links"><a href="/compress-images/">Image Compressor — prepare images first</a><a href="/qr-code-generator/">QR Code Studio — brand colors for your codes</a><a href="/youtube-thumbnail-maker/">Thumbnail Studio — palettes for channel branding</a></div></div>
   </article>
   
@@ -1489,7 +1520,7 @@ const TOOL_META={
  invoice:{t:'Free Invoice Generator — PDF Invoices, 150+ Currencies',d:'Free invoice generator with no sign-up and no watermark: professional PDF, Word and CSV invoices in 150+ currencies, with logo, tax and discount.'},
  safezone:{t:'Instagram Reels Safe Zone Checker — TikTok & Shorts, Free',d:'Free safe zone checker for Instagram Reels, TikTok and YouTube Shorts with exact pixel tables and a downloadable 1080×1920 overlay template for CapCut.'},
  qr:{t:'Free QR Code Generator — No Sign-Up, Never Expires',d:'Free QR code generator for URLs, Wi-Fi, vCards, email and text. Custom colors, PNG & SVG download — static codes that never expire and are never tracked.'},
- palette:{t:'Color Palette Generator from Image — Extract Colors Free',d:'Extract a color palette from any image free: dominant colors with % share, HEX/RGB/HSL, WCAG contrast checker and Tailwind export. No upload.'},
+ palette:{t:'Color Palette Generator from Image — Extract Colors Free',d:'Get a color palette from a photo or image free: dominant colors with % share, HEX/RGB/HSL, WCAG contrast checker and Tailwind export. No upload.'},
  counter:{t:'Free Word Counter Online — Reading & Speaking Time',d:'Free online word counter for scripts, essays and articles: words, characters, sentences, reading time, voiceover timing and keyword density.'},
  currency:{t:'Currency Converter — Live Exchange Rates, Free',d:'Free currency converter with live mid-market exchange rates, quick-amount tables and popular pairs — plus freelancer guides for USD to PKR and USD to INR.'},
  about:{t:'About Belvoria — Free Creator Tools & AI Agent Builder',d:'About Belvoria Creator Suite: a free AI agent builder and nine browser-based creator tools built for freelancers, creators and small businesses.'},

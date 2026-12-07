@@ -734,6 +734,15 @@ nav.main a{padding:8px 10px;font-size:13.5px}
     <ul><li><b>Compressing a compressed file again.</b> Every lossy pass throws away more detail — always compress from the original.</li><li><b>Using PNG for photos.</b> A phone photo as PNG can be several times larger than the same shot as JPEG or WebP, for no visible gain.</li><li><b>Forgetting to check the result size.</b> After compressing for a form, check the size in the list before uploading — 1 KB over the limit gets rejected.</li></ul>
     <h3>Pro tips</h3>
     <ul><li>Resize before you compress — a 6000px photo shown at 800px wastes megabytes.</li><li>Keep the originals — compression is one-way.</li><li>For product photos, zoom to 100% after compressing to check edges.</li><li>Screenshots with text: PNG output or quality 90+.</li></ul>
+  <h3>Compress images for websites: size targets that keep pages fast</h3>
+  <p>Heavy images slow pages down, and slow pages lose visitors. Aim for these targets — resize first with the max-width setting, then compress:</p>
+  <table><tr><th>Use</th><th>Width</th><th>Target size</th><th>Format</th></tr>
+  <tr><td>Hero / banner image</td><td>1920 px</td><td>Under 200 KB</td><td>WebP or JPEG</td></tr>
+  <tr><td>Blog or article image</td><td>1200 px</td><td>Under 150 KB</td><td>WebP or JPEG</td></tr>
+  <tr><td>Product photo</td><td>1200–1600 px</td><td>Under 200 KB</td><td>WebP, quality 80</td></tr>
+  <tr><td>Thumbnail / avatar</td><td>400–800 px</td><td>Under 100 KB</td><td>WebP or JPEG</td></tr></table>
+  <h3>Compressing for print vs screen</h3>
+  <p>For screens, resize to the display size and use quality 75–85% — a 6000 px photo shown at 800 px wastes megabytes. For print, do the opposite: keep the full pixel dimensions and use quality 90% or higher, because print needs far more pixels per inch than a screen. What matters for print is pixel count at your print size (about 300 pixels per inch of printed output), not the DPI label in the file. And never compress from an already-compressed copy when print quality matters — start from the original.</p>
     <h3>Features offered</h3><ul><li>Bulk compression with a quality slider</li><li>Target-size mode — hit an exact KB number</li><li>Max-width resize for web and forms</li><li>Output in WebP, JPEG or PNG</li><li>Download files one by one, or all together as a ZIP</li><li>Live before / after file-size stats</li></ul>
   <h3>Frequently asked questions</h3>
     <div class="faq"><b>How do I compress an image to 100 KB?</b><p>Set the Target size field to 100 before pressing Compress. The tool lowers the quality step by step until each file is at or under 100 KB.</p>
@@ -742,7 +751,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
     <b>Are my images uploaded to a server?</b><p>No. This compressor runs entirely in your browser, so private photos never leave your device.</p>
     <b>How many images can I compress at once?</b><p>There is no fixed batch limit — you can add hundreds of images. Very large batches work fastest on a desktop browser.</p>
     <b>Will compression remove quality from my photos?</b><p>At 75–85% quality the difference is invisible in normal viewing. For print or archival work, use 90%+ or keep the PNG original.</p>
-    <b>Can I compress images for a job application or exam form?</b><p>Yes — use target-size mode with the exact KB limit the form states (commonly 20 KB, 50 KB, 100 KB or 200 KB) and check the result size in the file list before uploading.</p></div>
+    <b>Can I compress images for a job application or exam form?</b><p>Yes — use target-size mode with the exact KB limit the form states (commonly 20 KB, 50 KB, 100 KB or 200 KB) and check the result size in the file list before uploading.</p>
+    <b>Can I compress a PNG without losing transparency?</b><p>Yes — use the quality slider and keep PNG or WebP as the output format. Do not use target-size mode for transparent graphics: it converts PNG to JPEG, and JPEG has no transparency, so the transparent areas are lost.</p></div>
     <div class="reltools"><h3>Related tools</h3><div class="links"><a href="/merge-pdf/">Merge PDF &amp; Converter — turn images into a PDF</a><a href="/color-palette-generator/">Color Palette Picker — brand colors from your photos</a><a href="/qr-code-generator/">QR Code Studio — brand-colored QR codes</a></div></div>
   </article>
 
@@ -1558,9 +1568,9 @@ const TOOL_META={
  summary:{t:'Text Summarizer — Summarize Articles & Essays Online Free',d:'Free text summarizer: turn long articles and essays into short summaries with extractive sentence ranking.'},
  citation:{t:'Citation Generator — Free APA, MLA & Chicago',d:'Create perfect APA 7th, MLA 9th and Chicago citations for books, websites and journals in seconds. Copy in one click — free, no sign-up.'},
  invisible:{t:'Invisible Character — Copy Blank Text Free',d:'Copy an invisible character (U+3164, zero-width space or braille blank) for a blank username, bio or message. Free, instant, one click — no sign-up.'},
- smalltext:{t:'Small Text Generator — Tiny Text for Bios & Captions',d:'Turn text into small caps, superscript, subscript, circled and fullwidth styles for bios, captions and usernames. Free and instant — copy in one click.'},
- bintotext:{t:'Binary to Text Converter — Decode Binary Instantly',d:'Decode binary to text free: paste 8-bit binary code — spaced or unspaced — and read the plain text instantly. UTF-8, no sign-up, no upload.'},
- bin:{t:'Text to Binary Converter — Free, Instant & No Upload',d:'Convert any text to 8-bit binary code (UTF-8) and decode it back in one click — free, instant, no sign-up. Everything runs in your browser.'},
+ smalltext:{t:'Small Letters Text Generator — Tiny Text for Bios',d:'Small letters text generator — turn text into small caps, superscript, subscript, circled and fullwidth styles for bios and captions. Free, instant.'},
+ bintotext:{t:'Binary Converter to Text Online — Free Decoder',d:'Free binary converter to text online: paste 8-bit binary code — spaced or unspaced — and read the plain text instantly. UTF-8, no sign-up, no upload.'},
+ bin:{t:'Text to Binary Encoding — Convert Text to Binary',d:'Convert text to binary encoding free: turn any text into 8-bit UTF-8 binary code and decode it back to text — no sign-up, runs in your browser.'},
  case:{t:'Uppercase to Lowercase Converter — Free & Instant',d:'Convert uppercase to lowercase (and back) free: change text to UPPERCASE, lowercase, Title Case or Sentence case in one click. No sign-up, no upload.'},
  compressor:{t:'Bulk Image Compressor — Shrink JPG, PNG & WebP Free',d:'Free bulk image compressor: compress JPG, PNG & WebP online, or compress an image to 100 KB, 200 KB or 50 KB. No upload, no sign-up, no watermark.'},
  pdf:{t:'Merge PDF Online Free — Combine PDFs, Images & Text',d:'Merge PDF files online free without uploading: combine PDFs in your order, convert images to PDF or text to PDF. No sign-up, no watermark, no daily limit.'},

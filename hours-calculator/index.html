@@ -469,6 +469,22 @@ nav.main a{padding:8px 10px;font-size:13.5px}
             "@type": "Answer",
             "text": "No. Every calculation runs in your browser and nothing is sent anywhere."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I add up a week of work hours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Add one row per day, use the − switch on a row for each lunch break, then press Add them up. The total appears in hours + minutes and in decimal hours for payroll."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is 1:45 not 1.45 hours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because minutes are base-60: 45 minutes is 0.75 of an hour, so 1:45 is 1.75 decimal hours. The calculator converts hours + minutes to decimal hours for you."
+          }
         }
       ]
     },
@@ -652,7 +668,7 @@ nav.main a{padding:8px 10px;font-size:13.5px}
   <div class="updated">Updated November 2026 · Guide</div>
   <h2>Hours Calculator: Add Time Durations &amp; Hours Between Two Times</h2>
   <table><tr><th colspan="2">Quick facts</th></tr><tr><td><b>Type</b></td><td>Calculator — time durations and time spans</td></tr><tr><td><b>Modes</b></td><td>Add/subtract durations, or hours between two times</td></tr><tr><td><b>Output</b></td><td>Hours + minutes and decimal hours</td></tr><tr><td><b>Overnight</b></td><td>Supported — tick "end time is next day"</td></tr><tr><td><b>Price</b></td><td>100% Free</td></tr><tr><td><b>Privacy</b></td><td>Everything is calculated locally, nothing stored</td></tr></table>
-  <div class="short-answer"><p><b>Short answer:</b> Add durations like 2:30 + 1:45 and get 4h 15m (4.25 hours), or pick a start and end time and get the hours between them — including overnight shifts. Both answers come in hours, minutes and decimal hours.</p></div>
+  <div class="short-answer"><p><b>Short answer:</b> Add time durations like 2:30 + 1:45 to get 4h 15m (4.25 decimal hours), or enter a start and end time to find the hours between them — including overnight shifts. Every answer comes in both hours + minutes and decimal hours, ready for timesheets and payroll.</p></div>
   <h3>Why adding hours by hand goes wrong</h3>
   <p>Minutes are base-60, not base-100 — so 2:30 + 1:45 is not 3:75, it is 4:15. Add a few more durations, or subtract a lunch break, and the mental maths slips. This calculator adds the minutes properly and carries the extra hour for you, so a timesheet of ten entries adds up exactly.</p>
   <h3>How to use it</h3>
@@ -661,9 +677,13 @@ nav.main a{padding:8px 10px;font-size:13.5px}
   <table><tr><th>Minutes</th><th>Decimal hours</th><th>Used for</th></tr><tr><td>15 min</td><td>0.25 h</td><td>Quarter-hour billing</td></tr><tr><td>30 min</td><td>0.50 h</td><td>Half-hour blocks</td></tr><tr><td>45 min</td><td>0.75 h</td><td>Three-quarter hour</td></tr><tr><td>8h 30m</td><td>8.50 h</td><td>A standard work day</td></tr></table><p>Decimal hours exist because payroll systems multiply hours by an hourly rate. 8 hours 30 minutes at $20/hour is 8.5 × 20 = $170 — multiplying 8:30 directly would be wrong.</p>
   <h3>Overnight shifts</h3>
   <p>A shift from 22:00 to 06:00 looks backwards if you read the clock naively — 06:00 is "before" 22:00. Tick "End time is next day" and the calculator adds 24 hours to the end time before subtracting, giving the correct 8 hours.</p>
+  <h3>Adding up a week of work hours</h3>
+  <p>A weekly timesheet is the most common use for this calculator. Add one row per day — Monday 8:30, Tuesday 7:45, and so on — and use the − switch on a row for each lunch break you want to subtract. The total comes out in hours + minutes and in decimal hours, so you can copy the decimal figure straight into a payroll form or an invoice.</p>
+  <h3>Common mistakes when adding time</h3>
+  <ul><li><b>Treating 1:45 as 1.45 hours.</b> 45 minutes is 0.75 of an hour, so 1:45 is 1.75 decimal hours — not 1.45. The calculator converts for you.</li><li><b>Forgetting the carry-over.</b> 45 + 30 minutes is 1 hour 15 minutes, not 75 minutes. The calculator carries the extra hour automatically.</li><li><b>Forgetting the overnight tick.</b> A shift from 22:00 to 06:00 without "next day" ticked gives a negative result — the end time looks earlier than the start.</li><li><b>Subtracting lunch twice.</b> If your start and end times already exclude lunch, do not also subtract it as a row.</li></ul>
   <h3>Features offered</h3><ul><li>Add any number of time durations</li><li>Subtract durations with the − switch (lunch breaks, pauses)</li><li>Hours between two times, with overnight support</li><li>Answers in hours + minutes and decimal hours</li><li>No sign-up, no upload, nothing stored</li><li>Works on phone and desktop</li></ul>
   <h3>Frequently asked questions</h3>
-    <div class="faq"><b>Is the hours calculator free?</b><p>Yes — 100% free, no sign-up and no daily limit.</p><b>How many durations can I add?</b><p>As many as you like — press "+ Add a duration" for each new row.</p><b>What are decimal hours?</b><p>Hours written as a decimal number: 30 minutes is 0.50 hours, 15 minutes is 0.25 hours. Payroll and invoicing systems use this format.</p><b>How do I calculate an overnight shift?</b><p>Pick the start and end times, then tick "End time is next day" — the calculator adds 24 hours to the end time before subtracting.</p><b>Can the total be negative?</b><p>If subtractions outweigh additions the calculator says so plainly and asks you to check the minus signs — a negative total is almost always a mistake.</p><b>Is my data stored anywhere?</b><p>No. Every calculation runs in your browser and nothing is sent anywhere.</p></div>
+    <div class="faq"><b>Is the hours calculator free?</b><p>Yes — 100% free, no sign-up and no daily limit.</p><b>How many durations can I add?</b><p>As many as you like — press "+ Add a duration" for each new row.</p><b>What are decimal hours?</b><p>Hours written as a decimal number: 30 minutes is 0.50 hours, 15 minutes is 0.25 hours. Payroll and invoicing systems use this format.</p><b>How do I calculate an overnight shift?</b><p>Pick the start and end times, then tick "End time is next day" — the calculator adds 24 hours to the end time before subtracting.</p><b>Can the total be negative?</b><p>If subtractions outweigh additions the calculator says so plainly and asks you to check the minus signs — a negative total is almost always a mistake.</p><b>Is my data stored anywhere?</b><p>No. Every calculation runs in your browser and nothing is sent anywhere.</p><b>How do I add up a week of work hours?</b><p>Add one row per day, use the − switch on a row for each lunch break, then press Add them up. The total appears in hours + minutes and in decimal hours for payroll.</p><b>Why is 1:45 not 1.45 hours?</b><p>Because minutes are base-60: 45 minutes is 0.75 of an hour, so 1:45 is 1.75 decimal hours. The calculator converts hours + minutes to decimal hours for you.</p></div>
   <div class="reltools"><h3>Related tools</h3><div class="links"><a href="/age-calculator/">Age Calculator — exact age in years, months, days</a><a href="/invoice-generator/">Invoice Maker — bill clients by the hour</a><a href="/word-counter/">Word Counter — count words and reading time</a></div></div>
 </article>
 
@@ -1583,18 +1603,18 @@ const TOOL_META={
  keyworddensity:{t:'Keyword Density Checker Online Free — Measure Density %',d:'Free keyword density checker: paste your text and a keyword to get the density percentage, word count and a top-keywords table.'},
  htmlviewer:{t:'HTML Viewer Online Free — Preview HTML Code Live',d:'Free HTML viewer: paste HTML code and see a live preview in a sandboxed iframe, with the source shown line by line. No sign-up, nothing uploaded.'},
  twittercard:{t:'Twitter Card Generator Online Free — X Card Meta Tags',d:'Free Twitter Card generator: build twitter:card meta tags for X with a live preview.'},
- ogchecker:{t:'Open Graph Checker — Preview Links for Facebook',d:'Free Open Graph checker: paste a page\'s HTML (or a URL) and see the og:title, og:description and og:image, with a live social preview card.'},
+ ogchecker:{t:'Open Graph Checker Free — Preview Links Instantly',d:'Free Open Graph checker: paste a page\'s HTML or a URL to see the og:title, og:description and og:image, with a live social preview card. No sign-up.'},
  sitemapgen:{t:'XML Sitemap Generator Online Free — Build a Sitemap.xml',d:'Free XML sitemap generator: paste your page URLs and get a valid sitemap.xml for Google Search Console. Changefreq, priority and lastmod included.'},
  robotstxt:{t:'Robots.txt Generator Online Free — Build a Robots.txt File',d:'Free robots.txt generator: build a robots.txt file with allow/disallow rules for any crawler, add your sitemap, and download the file. No sign-up.'},
  metaanalyzer:{t:'Meta Tags Analyzer Online Free — Check Title & OG Tags',d:'Free meta tags analyzer: paste a page’s HTML (or a URL) and see every meta tag found, with a checklist for title, description, Open Graph and canonical.'},
  metagen:{t:'Meta Tag Generator Online Free — SEO & Open Graph Tags',d:'Free meta tag generator: build SEO meta tags, Open Graph tags and Twitter Card tags for any page.'},
- jsonviewer:{t:'JSON Viewer Online Free — Format, Validate & Explore JSON',d:'Free JSON viewer: paste JSON to validate it, pretty-print it with a collapsible tree, or minify it.'},
+ jsonviewer:{t:'JSON Viewer Online Free — Format, Validate & Explore JSON',d:'Free JSON viewer: paste JSON to validate it, pretty-print it with a collapsible tree, or minify it to one line. Instant, no sign-up, nothing uploaded.'},
  testcard:{t:'Credit Card Generator Online Free — Luhn-Valid TEST Cards',d:'Free test credit card generator: Luhn-valid TEST numbers for Visa, Mastercard, Amex and Discover — testing only, not real cards.'},
  fakename:{t:'Fake Name Generator Online Free — Realistic Test Names',d:'Free fake name generator: random realistic fictional names for testing, placeholders and sample data. US, UK, Pakistan and India name lists.'},
  hourscalc:{t:'Hours Calculator Online Free — Add Time & Durations',d:'Free hours calculator: add time durations like 2:30 + 1:45, or find the hours between two times. Results in hours, minutes and decimal hours. No sign-up.'},
  agecalc:{t:'Age Calculator Online Free — Exact Age in Years & Days',d:'Free age calculator: enter your date of birth and get your exact age in years, months and days, plus total days lived and your next birthday.'},
  pdftozip:{t:'PDF to ZIP Online Free — Pack PDFs into a ZIP File',d:'Free PDF to ZIP tool: pack one or many PDFs into a single ZIP file for email and upload. No upload, no sign-up, no watermark.'},
- pdftojpg:{t:'PDF to JPG — Convert PDF Pages to JPG Images',d:'Free PDF to JPG converter: turn every PDF page into a JPG image — pick 72, 150 or 300 DPI. No upload, no sign-up, no watermark.'},
+ pdftojpg:{t:'PDF to JPG Free Online — Convert Pages to JPG',d:'Free PDF to JPG converter: turn every PDF page into a JPG image — pick 72, 150 or 300 DPI. No upload, no sign-up, no watermark. Try it now — free.'},
  pdf2mb:{t:'Compress PDF to 2MB Online Free — Shrink PDF to 2MB',d:'Free PDF compressor: shrink a PDF down to 2MB in your browser. Real size shown after compression — if the target cannot be reached, we say so.'},
  pdf1mb:{t:'Compress PDF to 1MB Online Free — Shrink PDF to 1MB',d:'Free PDF compressor: shrink a PDF down to 1MB in your browser. Real size shown after compression — if the target cannot be reached, we say so.'},
  pdf500:{t:'Compress PDF to 500KB Online Free — Shrink PDF to 500KB',d:'Free PDF compressor: shrink a PDF down to 500KB in your browser. Real size shown after compression — if the target cannot be reached, we say so.'},
@@ -1605,29 +1625,29 @@ const TOOL_META={
  pdf50:{t:'Compress PDF to 50KB Online Free — Shrink PDF to 50KB',d:'Free PDF compressor: shrink a PDF down to 50KB in your browser. Real size shown after compression — if the target cannot be reached, we say so.'},
  pdfcompress:{t:'Compress PDF Online Free — Reduce PDF File Size',d:'Free PDF compressor: reduce PDF file size in your browser. Pick quality and resolution, see the real before/after size. No upload, no sign-up.'},
  split:{t:'Split PDF Online Free — Split a PDF into Pages or Ranges',d:'Free split PDF tool: split a PDF into separate files by page ranges, or one PDF per page. Download as a ZIP. No upload, no sign-up.'},
- rotate:{t:'Rotate PDF — Rotate Pages 90°, 180° or 270°',d:'Free rotate PDF tool: rotate all pages or selected pages of a PDF by 90, 180 or 270 degrees. No upload, no sign-up, no watermark.'},
- imgconv:{t:'Image Converter — Convert JPG, PNG & WebP Online Free',d:'Free image converter: convert images between JPG, PNG and WebP in bulk. Quality control, ZIP download — no sign-up, no watermark.'},
- svgconv:{t:'SVG Converter — SVG to PNG/JPG & Images to SVG',d:'Free SVG converter: turn SVG into PNG or JPG, and turn JPG/PNG images into SVG files. No sign-up, no watermark — everything runs in your browser.'},
- c1mb:{t:'Compress Image to 1MB — Free Online Image Compressor',d:'Free compress image to 1MB tool: shrink JPG, PNG & WebP images to under 1 MB online. No sign-up, no watermark — files never leave your browser.'},
- cjpg:{t:'Compress JPG Online Free — Quality & Target Size',d:'Free JPG compressor: compress JPG images online with a quality slider and target size. Batch support, ZIP download — no sign-up, no watermark.'},
- c200kb:{t:'Compress JPEG to 200KB — Free Online JPEG Compressor',d:'Free compress JPEG to 200KB tool: shrink JPG photos to under 200 KB online. No sign-up, no watermark — files never leave your browser.'},
- c100kb:{t:'Compress JPEG to 100KB — Free Online JPEG Compressor',d:'Free compress JPEG to 100KB tool: shrink JPG photos to under 100 KB online. No sign-up, no watermark — files never leave your browser.'},
- c20kb:{t:'Compress Image to 20KB — Free Online Image Compressor',d:'Free compress image to 20KB tool: shrink JPG, PNG & WebP images to under 20 KB online. No sign-up, no watermark — files never leave your browser.'},
- c50kb:{t:'Compress Image to 50KB — Free Online Image Compressor',d:'Free compress image to 50KB tool: shrink JPG, PNG & WebP images to under 50 KB online. No sign-up, no watermark — files never leave your browser.'},
- videotogif:{t:'Video to GIF Converter — Animated GIFs Free Online',d:'Free video to GIF converter: turn a short video clip into a real animated GIF — pick start, end, FPS and width.'},
- favicon:{t:'Favicon Generator — Make a Favicon ICO & PNG Free Online',d:'Free favicon generator: turn any image into a favicon — download a real .ico file with 16, 32 and 48 px sizes plus PNGs. No sign-up, no watermark.'},
- textimage:{t:'Text to Image — Turn Text into a PNG Image Online Free',d:'Free text to image tool: turn words into a PNG image with your font, size, colors and background. Download in one click — no sign-up, no watermark.'},
- speech:{t:'Speech to Text — Free Online Voice to Text Converter',d:'Free speech to text: speak and see your words typed live (Chrome), or type and paste as a fallback. Download the transcript as TXT — no sign-up, no upload.'},
+ rotate:{t:'Rotate PDF Free Online — Fix Sideways Pages Fast',d:'Free rotate PDF tool: rotate all pages or selected pages of a PDF by 90, 180 or 270 degrees. No upload, no sign-up, no watermark. Try it now — free.'},
+ imgconv:{t:'Image Converter — Convert JPG, PNG & WebP Free Online',d:'Convert images between JPG, PNG and WebP free — bulk conversion with quality control and ZIP download. No sign-up, no upload, no watermark.'},
+ svgconv:{t:'SVG Converter — Free SVG to PNG, JPG & Image to SVG',d:'Convert SVG to PNG or JPG at up to 4096 px, or wrap a JPG/PNG photo into an SVG file — free, instant, no sign-up. Files stay in your browser.'},
+ c1mb:{t:'Compress Image to 1MB — Free, Instant & No Upload',d:'Shrink any image to under 1 MB free — JPG, PNG and WebP, with quality to spare. No sign-up, no watermark, files never leave your browser.'},
+ cjpg:{t:'Compress JPG Online — Free JPG Compressor, No Sign-Up',d:'Compress JPG images online free — quality slider, target size and batch ZIP download. No sign-up, no watermark, files stay in your browser.'},
+ c200kb:{t:'Compress JPEG to 200KB — Free, Instant & No Upload',d:'Shrink JPG photos to under 200 KB free — more room, better quality than 100 KB. No sign-up, no watermark, files stay in your browser.'},
+ c100kb:{t:'Compress JPEG to 100KB — Free, Instant & No Upload',d:'Shrink JPG photos to under 100 KB free — the classic size for job forms and photo uploads. No sign-up, no watermark, files stay in your browser.'},
+ c20kb:{t:'Compress Image to 20KB — Free, Instant & No Upload',d:'Shrink images to under 20 KB free — the strictest upload limit, for forms and portals. No sign-up, no watermark, files stay in your browser.'},
+ c50kb:{t:'Compress Image to 50KB — Free, Instant & No Upload',d:'Shrink JPG, PNG and WebP images to under 50 KB free — exact size for forms and portals. No sign-up, no watermark, files stay in your browser.'},
+ videotogif:{t:'Video to GIF Converter — Animated GIFs Free Online',d:'Turn a short video into a real animated GIF free — pick start, end, FPS and width. No sign-up, no watermark, video never leaves your browser.'},
+ favicon:{t:'Favicon Generator — Free Favicon Maker (ICO & PNG)',d:'Turn any image into a favicon in seconds — free favicon generator with a real .ico (16, 32, 48 px) and PNG downloads. No sign-up, no upload.'},
+ textimage:{t:'Text to Image — Turn Text into a PNG Image Free',d:'Free text to image tool: turn words into a PNG image with your font, size, colors and background. Download in one click — no sign-up, no watermark.'},
+ speech:{t:'Speech to Text — Free Voice to Text, Instantly',d:'Turn speech into text free — speak and see your words typed live, then download the transcript as TXT. No sign-up, no upload.'},
  editor:{t:'Online Text Editor — Free Notepad with Word Count',d:'Free online text editor: write and edit text with live word count, then download as TXT or Word (.doc) or print.'},
  summary:{t:'Text Summarizer — Summarize Articles & Essays Online Free',d:'Free text summarizer: turn long articles and essays into short summaries with extractive sentence ranking.'},
- citation:{t:'Citation Generator — Free APA, MLA & Chicago Citations',d:'Free citation generator: create APA 7th, MLA 9th and Chicago citations for books, websites and journal articles. Copy in one click — no sign-up.'},
- invisible:{t:'Invisible Character — Copy Blank Text & Invisible Characters',d:'Free invisible character tool: copy blank text (U+3164, zero-width space, braille blank) for usernames, bios and messages. One click to copy — no sign-up.'},
- smalltext:{t:'Small Text Generator — Tiny, Superscript & Small Caps Text',d:'Free small text generator: turn normal text into small caps, superscript, subscript, circled and fullwidth text for bios, captions and usernames.'},
- bintotext:{t:'Binary to Text Converter — Decode Binary to Text',d:'Free binary to text converter: decode 8-bit binary code back into readable text (UTF-8). Paste binary with or without spaces — no sign-up, no upload.'},
- bin:{t:'Text to Binary Converter — Encode Text to Binary Code Online',d:'Free text to binary converter: turn any text into 8-bit binary code (UTF-8) and decode it back. No sign-up, no upload — everything runs in your browser.'},
- case:{t:'Case Converter — Uppercase, Lowercase & Title Case',d:'Free case converter: change text to UPPERCASE, lowercase, Title Case or Sentence Case online. No upload, no sign-up — your text never leaves your browser.'},
+ citation:{t:'Citation Generator — Free APA, MLA & Chicago',d:'Create perfect APA 7th, MLA 9th and Chicago citations for books, websites and journals in seconds. Copy in one click — free, no sign-up.'},
+ invisible:{t:'Invisible Character — Copy Blank Text Free',d:'Copy an invisible character (U+3164, zero-width space or braille blank) for a blank username, bio or message. Free, instant, one click — no sign-up.'},
+ smalltext:{t:'Small Text Generator — Tiny Text for Bios & Captions',d:'Turn text into small caps, superscript, subscript, circled and fullwidth styles for bios, captions and usernames. Free and instant — copy in one click.'},
+ bintotext:{t:'Binary to Text Converter — Decode Binary Instantly',d:'Decode binary to text free: paste 8-bit binary code — spaced or unspaced — and read the plain text instantly. UTF-8, no sign-up, no upload.'},
+ bin:{t:'Text to Binary Converter — Free, Instant & No Upload',d:'Convert any text to 8-bit binary code (UTF-8) and decode it back in one click — free, instant, no sign-up. Everything runs in your browser.'},
+ case:{t:'Uppercase to Lowercase Converter — Free & Instant',d:'Convert uppercase to lowercase (and back) free: change text to UPPERCASE, lowercase, Title Case or Sentence case in one click. No sign-up, no upload.'},
  compressor:{t:'Bulk Image Compressor — Shrink JPG, PNG & WebP Free',d:'Free bulk image compressor: compress JPG, PNG & WebP online, or compress an image to 100 KB, 200 KB or 50 KB. No upload, no sign-up, no watermark.'},
- pdf:{t:'Merge PDF Online Free — Combine PDFs, Images & Text',d:'Merge PDF files online free without uploading: combine PDFs in your order, convert images to PDF or text to PDF. No sign-up, no watermark, no daily limit.'},
+ pdf:{t:'Merge PDF Online Free — Combine PDFs in Seconds',d:'Merge PDF files free in your browser — combine PDFs, images or text in your order. No upload, no watermark, no daily limit.'},
  thumbnail:{t:'YouTube Thumbnail Maker & Tags Generator — Free',d:'Free YouTube thumbnail maker (1280×720, no watermark) plus a tags generator with a 500-character counter. Titles, descriptions and tags in one tool.'},
  invoice:{t:'Free Invoice Generator — PDF Invoices, 150+ Currencies',d:'Free invoice generator with no sign-up and no watermark: professional PDF, Word and CSV invoices in 150+ currencies, with logo, tax and discount.'},
  safezone:{t:'Instagram Reels Safe Zone Checker — TikTok & Shorts, Free',d:'Free safe zone checker for Instagram Reels, TikTok and YouTube Shorts with exact pixel tables and a downloadable 1080×1920 overlay template for CapCut.'},

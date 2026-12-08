@@ -1,16 +1,167 @@
-# Belvoria Creator Suite
+# Belvoria Outlet
 
-> Free online creator tools — AI Agent Builder, image compressor, PDF merger, YouTube thumbnail & tags, invoice maker, Reels safe-zone checker, QR studio, color palette picker, word counter, and currency converter. No sign-up, no watermark. Files are processed in the browser.
+> Belvoria Outlet offers 109 free online tools in 16 categories — AI tools, image editing, PDF tools, text tools, SEO and website tools, calculators and more. No sign-up, no watermark. File-processing tools run entirely in your browser: your files are processed locally and are never uploaded to a server.
 
-## Tools
+## AI Tools
 
-- [AI Agent Builder](https://belvoriaoutlet.shop/ai-agent-builder/): Describe an AI agent in plain words and get a full system prompt and knowledge base for WhatsApp, Telegram, Messenger, Instagram, or your website. Free, no sign-up.
-- [Bulk Image Compressor](https://belvoriaoutlet.shop/compress-images/): Compress images in bulk to WebP, JPEG, or PNG, with a target file-size mode. Free, no sign-up.
-- [PDF Merger & Converter](https://belvoriaoutlet.shop/merge-pdf/): Merge multiple PDFs and convert between PDF and images. Free, no sign-up.
-- [YouTube HD Thumbnail & Tags](https://belvoriaoutlet.shop/youtube-thumbnail-maker/): Generate YouTube titles, descriptions, tags, and HD thumbnails. Free, no sign-up.
-- [Freelance PDF Invoice Maker](https://belvoriaoutlet.shop/invoice-generator/): Create professional PDF invoices in 150+ currencies. Free, no sign-up.
-- [Reels & Shorts Safe-Zone Checker](https://belvoriaoutlet.shop/reels-safe-zone-checker/): Check whether text and UI are inside the safe zone on Reels, Shorts, and TikTok. Free, no sign-up.
-- [Custom QR Code Studio](https://belvoriaoutlet.shop/qr-code-generator/): Create QR codes, read QR codes from images, and build UTM links. Free, no sign-up.
-- [Image Color Palette Picker](https://belvoriaoutlet.shop/color-palette-generator/): Extract color palettes from any image with WCAG contrast checks. Free, no sign-up.
-- [Word & Script Counter](https://belvoriaoutlet.shop/word-counter/): Count words and characters, check keyword density and readability. Free, no sign-up.
-- [Universal Currency Converter](https://belvoriaoutlet.shop/currency-converter/): Convert between 150+ currencies with live rates and a 30-day chart. Free, no sign-up.
+- [AI Agent Builder](https://belvoriaoutlet.shop/ai-agent-builder/): Describe your business, get a ready-to-deploy AI agent.
+
+## Images Editing Tools
+
+- [Bulk Image Compressor](https://belvoriaoutlet.shop/compress-images/): Shrink JPG, PNG & WebP in bulk.
+- [Image Color Palette Picker](https://belvoriaoutlet.shop/color-palette-generator/): Dominant colors, HEX / RGB / HSL.
+- [Favicon Generator](https://belvoriaoutlet.shop/favicon-generator/): Turn any image into a favicon.ico — 16, 32 & 48 px.
+- [Video to GIF Converter](https://belvoriaoutlet.shop/video-to-gif-converter/): Turn video clips into real animated GIFs — start, end & FPS.
+- [Compress Image to 50KB](https://belvoriaoutlet.shop/compress-image-to-50kb/): Shrink any image to under 50 KB — for forms & uploads.
+- [Compress Image to 20KB](https://belvoriaoutlet.shop/compress-image-to-20kb/): Shrink any image to under 20 KB — for the strictest limits.
+- [Compress JPEG to 100KB](https://belvoriaoutlet.shop/compress-jpeg-to-100kb/): Shrink JPEG photos to under 100 KB — for job forms.
+- [Compress JPEG to 200KB](https://belvoriaoutlet.shop/compress-jpeg-to-200kb/): Shrink JPEG photos to under 200 KB — quality headroom.
+- [Compress JPG](https://belvoriaoutlet.shop/compress-jpg/): Batch JPG compressor — quality slider & target size.
+- [Compress Image to 1MB](https://belvoriaoutlet.shop/compress-image-to-1mb/): Shrink any image to under 1 MB — quality + sendable.
+- [SVG Converter](https://belvoriaoutlet.shop/svg-converter/): SVG to PNG/JPG — and images back to SVG.
+- [Image Converter](https://belvoriaoutlet.shop/image-converter/): Convert JPG, PNG & WebP in bulk — with ZIP download.
+- [Reverse Image Search](https://belvoriaoutlet.shop/reverse-image-search/): Image details + hash + Lens / TinEye / Bing links.
+- [Face Shape Detector](https://belvoriaoutlet.shop/face-shape-detector/): Measure your face shape from a photo.
+- [AI Image Detector](https://belvoriaoutlet.shop/ai-image-detector/): Evidence-based likelihood that an image is AI-made.
+- [Face Search](https://belvoriaoutlet.shop/face-search/): Detect faces in a photo, then search Lens / PimEyes.
+
+## Online PDF Tools
+
+- [PDF Merger & Converter](https://belvoriaoutlet.shop/merge-pdf/): Merge, reorder, images & text to PDF.
+- [Freelance PDF Invoice Maker](https://belvoriaoutlet.shop/invoice-generator/): Pro invoices in any currency, PDF export.
+- [Rotate PDF](https://belvoriaoutlet.shop/rotate-pdf/): Rotate PDF pages 90°, 180° or 270° — all or selected.
+- [Split PDF](https://belvoriaoutlet.shop/split-pdf/): Split a PDF into ranges or one file per page.
+- [Compress PDF](https://belvoriaoutlet.shop/compress-pdf/): Reduce PDF file size with quality and resolution control.
+- [Compress PDF to 50KB](https://belvoriaoutlet.shop/compress-pdf-to-50kb/): Shrink a PDF down to 50KB for uploads and forms.
+- [Compress PDF to 100KB](https://belvoriaoutlet.shop/compress-pdf-to-100kb/): Shrink a PDF down to 100KB for uploads and forms.
+- [Compress PDF to 150KB](https://belvoriaoutlet.shop/compress-pdf-to-150kb/): Shrink a PDF down to 150KB for uploads and forms.
+- [Compress PDF to 200KB](https://belvoriaoutlet.shop/compress-pdf-to-200kb/): Shrink a PDF down to 200KB for uploads and forms.
+- [Compress PDF to 300KB](https://belvoriaoutlet.shop/compress-pdf-to-300kb/): Shrink a PDF down to 300KB for uploads and forms.
+- [Compress PDF to 500KB](https://belvoriaoutlet.shop/compress-pdf-to-500kb/): Shrink a PDF down to 500KB for uploads and forms.
+- [Compress PDF to 1MB](https://belvoriaoutlet.shop/compress-pdf-to-1mb/): Shrink a PDF down to 1MB for uploads and forms.
+- [Compress PDF to 2MB](https://belvoriaoutlet.shop/compress-pdf-to-2mb/): Shrink a PDF down to 2MB for uploads and forms.
+- [PDF to JPG](https://belvoriaoutlet.shop/pdf-to-jpg/): Convert PDF pages to JPG images at 72–300 DPI.
+- [PDF to ZIP](https://belvoriaoutlet.shop/pdf-to-zip/): Pack one or many PDFs into a single ZIP.
+- [Lock PDF](https://belvoriaoutlet.shop/lock-pdf/): Password-protect a PDF in your browser.
+- [Unlock PDF](https://belvoriaoutlet.shop/unlock-pdf/): Remove the password from a PDF you own.
+- [PDF to Word](https://belvoriaoutlet.shop/pdf-to-word/): Convert a PDF into an editable Word file.
+- [Word to PDF](https://belvoriaoutlet.shop/word-to-pdf/): Convert a Word document into a PDF.
+- [Excel to PDF](https://belvoriaoutlet.shop/excel-to-pdf/): Convert a spreadsheet sheet into a PDF.
+- [PowerPoint to PDF](https://belvoriaoutlet.shop/powerpoint-to-pdf/): Convert presentation slides into a PDF.
+- [JPG To Word](https://belvoriaoutlet.shop/jpg-to-word/): OCR a JPG/PNG into a real .docx.
+
+## Creator Tools
+
+- [YouTube HD Thumbnail & Tags](https://belvoriaoutlet.shop/youtube-thumbnail-maker/): Design thumbnails, titles & SEO tags.
+- [Reels & Shorts Safe-Zone](https://belvoriaoutlet.shop/reels-safe-zone-checker/): TikTok, Reels & Shorts UI overlay guides.
+- [Custom QR Code Studio](https://belvoriaoutlet.shop/qr-code-generator/): URLs, Wi-Fi, contacts — PNG & SVG.
+
+## Text Tools
+
+- [Word & Script Counter](https://belvoriaoutlet.shop/word-counter/): Words, reading & voiceover timing.
+
+## Text Analysis Tools
+
+- [Case Converter](https://belvoriaoutlet.shop/uppercase-to-lowercase/): UPPERCASE, lowercase, Title Case & Sentence case in one click.
+- [Text to Binary Converter](https://belvoriaoutlet.shop/text-to-binary/): Turn text into 8-bit binary code — and decode it back.
+- [Binary to Text Converter](https://belvoriaoutlet.shop/binary-to-text/): Decode 8-bit binary code back into plain text.
+- [Small Text Generator](https://belvoriaoutlet.shop/small-text-generator/): Small caps, superscript & tiny text for bios and captions.
+- [Invisible Character](https://belvoriaoutlet.shop/invisible-character/): Copy blank text & invisible characters in one click.
+- [Citation Generator](https://belvoriaoutlet.shop/citation-generator/): APA, MLA & Chicago citations for books, sites & journals.
+- [Text Summarizer](https://belvoriaoutlet.shop/text-summarizer/): Shorten long articles & essays into key sentences.
+- [Online Text Editor](https://belvoriaoutlet.shop/online-text-editor/): Free notepad with word count, TXT & Word download.
+- [Speech to Text](https://belvoriaoutlet.shop/speech-to-text/): Speak and see your words typed live — free voice typing.
+- [Text to Image](https://belvoriaoutlet.shop/text-to-image/): Turn words into a PNG image — quotes, posts & covers.
+- [Plagiarism Checker](https://belvoriaoutlet.shop/plagiarism-checker/): Check pasted text for copied content.
+- [Article Rewriter](https://belvoriaoutlet.shop/article-rewriter/): Rewrite text with synonym substitution.
+- [Free Grammar Checker](https://belvoriaoutlet.shop/grammar-checker/): Check grammar, spelling and punctuation.
+- [Paraphrasing Tool](https://belvoriaoutlet.shop/paraphrasing-tool/): Rephrase sentences with synonyms + restructuring.
+- [AI Writer](https://belvoriaoutlet.shop/ai-writer/): Generate text from a topic with free AI.
+- [AI Humanizer](https://belvoriaoutlet.shop/ai-humanizer/): Make AI-sounding text read more naturally.
+- [AI Content Detector](https://belvoriaoutlet.shop/ai-content-detector/): Score text for AI-generation likelihood.
+- [Image To Text Converter](https://belvoriaoutlet.shop/image-to-text/): Read text out of any image with OCR.
+- [OCR](https://belvoriaoutlet.shop/ocr/): Batch OCR for images and whole PDFs.
+- [Image Translator](https://belvoriaoutlet.shop/image-translator/): OCR a photo and translate its text.
+
+## Finance Tools
+
+- [Universal Currency Converter](https://belvoriaoutlet.shop/currency-converter/): Convert between 150+ world currencies with live rates — built for invoices, quotes and client payments.
+
+## Online Calculators
+
+- [Age Calculator](https://belvoriaoutlet.shop/age-calculator/): Exact age in years, months and days + next birthday.
+- [Hours Calculator](https://belvoriaoutlet.shop/hours-calculator/): Add durations or find hours between two times.
+
+## Other Tools
+
+- [Fake Name Generator](https://belvoriaoutlet.shop/fake-name-generator/): Random fictional names for testing and placeholders.
+- [Credit Card Generator](https://belvoriaoutlet.shop/credit-card-generator/): Luhn-valid TEST card numbers — testing only.
+
+## Development Tools
+
+- [JSON Viewer](https://belvoriaoutlet.shop/json-viewer/): Validate, pretty-print and explore JSON as a tree.
+- [HTML Viewer](https://belvoriaoutlet.shop/html-viewer/): Render HTML live in a sandboxed preview.
+
+## Meta Tags Tools
+
+- [Meta Tag Generator](https://belvoriaoutlet.shop/meta-tag-generator/): Build SEO, Open Graph and Twitter Card tags.
+- [Meta Tags Analyzer](https://belvoriaoutlet.shop/meta-tags-analyzer/): Check title, description, OG and canonical tags.
+- [Robots.txt Generator](https://belvoriaoutlet.shop/robots-txt-generator/): Build allow/disallow rules and download robots.txt.
+- [XML Sitemap Generator](https://belvoriaoutlet.shop/xml-sitemap-generator/): Build a valid sitemap.xml from your URLs.
+- [Open Graph Checker](https://belvoriaoutlet.shop/open-graph-checker/): Check OG tags and preview the social share card.
+- [Twitter Card Generator](https://belvoriaoutlet.shop/twitter-card-generator/): Build Twitter Card tags with a live preview.
+
+## Keywords Tools
+
+- [Keyword Density Checker](https://belvoriaoutlet.shop/keyword-density-checker/): Keyword density % + top keywords table.
+- [Keyword Research Tool](https://belvoriaoutlet.shop/keyword-research/): Related keyword ideas from real sources.
+- [Keyword Position Checker](https://belvoriaoutlet.shop/keyword-position-checker/): Find a domain’s position in the top 10 results.
+- [Keyword Difficulty Checker](https://belvoriaoutlet.shop/keyword-difficulty-checker/): Estimated 0–100 difficulty score for any keyword.
+- [Long Tail Keyword Tool](https://belvoriaoutlet.shop/long-tail-keyword-tool/): Long-tail keyword ideas from real suggestions.
+
+## Website Management Tools
+
+- [Page Speed Test](https://belvoriaoutlet.shop/page-speed-test/): Real PageSpeed score + Core Web Vitals + top fixes.
+- [DNS Checker](https://belvoriaoutlet.shop/dns-checker/): Live A / MX / TXT / NS / CNAME records.
+- [URL Shortener](https://belvoriaoutlet.shop/url-shortener/): Short is.gd link in one click.
+- [SEO Score Checker](https://belvoriaoutlet.shop/seo-score-checker/): On-page SEO score /100 + checklist.
+- [Online Ping Website Tool](https://belvoriaoutlet.shop/ping-tool/): Check website HTTP latency.
+- [Website Page Snooper](https://belvoriaoutlet.shop/website-page-snooper/): Inspect a page: status, headers, title, links.
+- [Open Graph Generator](https://belvoriaoutlet.shop/open-graph-generator/): Create OG meta tags + live preview.
+- [Mobile Friendly Test](https://belvoriaoutlet.shop/mobile-friendly-test/): Basic mobile-friendliness check for any URL.
+- [PTCL Speed Test](https://belvoriaoutlet.shop/ptcl-speed-test/): Download, upload and latency, measured live.
+- [Google Cache Checker](https://belvoriaoutlet.shop/google-cache-checker/): Latest Wayback snapshot for any URL (Google Cache is dead).
+- [Find Facebook ID](https://belvoriaoutlet.shop/find-facebook-id/): Extract a profile or page numeric ID, or the manual steps.
+- [What Is My Browser](https://belvoriaoutlet.shop/what-is-my-browser/): Your browser, version, IP and screen, read live.
+- [Is It Down](https://belvoriaoutlet.shop/is-it-down/): Down for everyone, or just for you?.
+
+## Website Tracking Tools
+
+- [Server Status Checker](https://belvoriaoutlet.shop/server-status-checker/): Up/down verdict + HTTP status + response time.
+- [Redirect Checker](https://belvoriaoutlet.shop/redirect-checker/): Full redirect chain, hop by hop.
+- [Index Checker](https://belvoriaoutlet.shop/index-checker/): Found / not found in Common Crawl + record count.
+- [GEO IP Locator](https://belvoriaoutlet.shop/geo-ip-locator/): Country, city, ISP, timezone + map link.
+- [Alexa Rank Checker](https://belvoriaoutlet.shop/alexa-rank-checker/): Tranco rank (Alexa retired in 2022).
+- [Page Authority Checker](https://belvoriaoutlet.shop/page-authority-checker/): Estimated 0–100 authority score for one URL.
+
+## Domains Tools
+
+- [Domain Age Checker](https://belvoriaoutlet.shop/domain-age-checker/): Registration date + age + expiry + registrar.
+- [Website Traffic Checker](https://belvoriaoutlet.shop/website-traffic-checker/): Tranco rank + recent history.
+- [Domain Authority Checker](https://belvoriaoutlet.shop/domain-authority-checker/): Estimated 0–100 authority score from public signals.
+- [Spam Score Checker](https://belvoriaoutlet.shop/spam-score-checker/): 8 spam-risk signals checked for any URL.
+- [Domain Hosting Checker](https://belvoriaoutlet.shop/domain-hosting-checker/): Who hosts this domain? IP, provider, location.
+- [Bulk Domain Rating Checker](https://belvoriaoutlet.shop/bulk-domain-rating-checker/): Rate up to 10 domains side by side.
+- [Index Pages Checker](https://belvoriaoutlet.shop/index-pages-checker/): Count indexed pages for a domain.
+
+## BackLink Tools
+
+- [Backlink Checker](https://belvoriaoutlet.shop/backlink-checker/): Public-index sample of pages linking to a domain.
+- [Backlink Maker](https://belvoriaoutlet.shop/backlink-maker/): A personalised backlink plan — not fake links.
+
+## About
+
+- [About Belvoria Outlet](https://belvoriaoutlet.shop/about/): Free online tools with no sign-up, no watermark and no daily limits; files are processed locally in your browser.
+- [Contact](https://belvoriaoutlet.shop/contact/): Contact Belvoria Outlet by email at belvoriaoutlet.shop@gmail.com.
+- [Privacy Policy](https://belvoriaoutlet.shop/privacy/): Tools run in your browser; files are never uploaded, stored or shared.
+- [Terms & Conditions](https://belvoriaoutlet.shop/terms/): All tools are free to use, provided as-is.

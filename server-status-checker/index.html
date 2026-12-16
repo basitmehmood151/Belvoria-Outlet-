@@ -595,6 +595,7 @@ nav.main a{padding:8px 10px;font-size:13.5px}
     <input id="ssUrl" type="url" placeholder="https://example.com" value="https://belvoriaoutlet.shop/" /></div>
     <div class="btnrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
       <button class="btn primary" id="ssRun" type="button">Check status</button>
+      <button class="btn" id="bvTrySample" type="button">Try Sample</button>
       <button class="btn danger" id="ssClear" type="button">Clear</button>
     </div>
     <div class="stat-grid">
@@ -628,7 +629,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
   <h3>Features offered</h3><ul><li>Live HTTP status from an independent server</li><li>Up, Redirects, Client error and Server error verdicts</li><li>Response time in milliseconds</li><li>Server software and content-type headers shown</li><li>Works even when your own connection is the problem</li><li>No sign-up, no limit, nothing stored</li></ul>
   <h3>Frequently asked questions</h3>
     <div class="faq"><b>Is the server status checker free?</b><p>Yes — 100% free, no sign-up and no daily limit.</p><b>How is this different from refreshing the page?</b><p>Refreshing tests your connection. This tool tests from the Belvoria API server, so it tells you whether the site is down for everyone or just for you.</p><b>What does HTTP 503 mean?</b><p>Service unavailable — the server is running but cannot handle the request right now, usually because it is overloaded or under maintenance.</p><b>The site is up here but will not load for me. Why?</b><p>The problem is on your side: your Wi-Fi, your DNS cache, or your provider. Try another network, or clear your DNS cache and try again.</p><b>Can I check a page that needs a login?</b><p>The tool only reads the public response. A login page will answer 200 or redirect to the login screen — it cannot log in for you.</p><b>Are checked URLs stored?</b><p>No. The URL is checked once and is not stored.</p><b>What should I do if a website is down?</b><p>Wait a few minutes and check again — short outages often clear on their own. If it stays down, try another network to rule out your own connection, then look for the site&apos;s status page or social account for an outage update.</p><b>Can I check a website&apos;s status history?</b><p>No — this tool checks the live status only and keeps no history. To track uptime over days and weeks, use a monitoring service that checks the site on a schedule and records each result.</p></div>
-  <div class="reltools"><h3>Related tools</h3><div class="links"><a href="/redirect-checker/">Redirect Checker — follow the redirect chain</a><a href="/dns-checker/">DNS Checker — look up DNS records</a><a href="/page-speed-test/">Page Speed Test — how fast does it load?</a></div></div>
+  <p class="hub-link"><a href="/website-tools/">Explore related tools in Website Management & Tracking Tools</a></p>
+<div class="reltools"><h3>Related tools</h3><div class="links"><a href="/redirect-checker/">Redirect Checker — follow the redirect chain</a><a href="/dns-checker/">DNS Checker — look up DNS records</a><a href="/page-speed-test/">Page Speed Test — how fast does it load?</a></div></div>
 </article>
 
 
@@ -2712,6 +2714,22 @@ function bvValidDomain(v){
     document.getElementById('ssUrl').value='';
     ['ssStatus','ssMs','ssServer','ssVerdict'].forEach(function(id){document.getElementById(id).textContent='—';});
     document.getElementById('ssOut').innerHTML='';say('',true);
+  });
+})();
+</script>
+<script>
+(function(){
+  var values={"ssUrl": "belvoriaoutlet.shop"};
+  var btn=document.getElementById("bvTrySample");
+  if(!btn)return;
+  btn.addEventListener("click",function(){
+    Object.keys(values).forEach(function(id){
+      var el=document.getElementById(id);
+      if(!el)return;
+      el.value=values[id];
+      el.dispatchEvent(new Event("input",{bubbles:true}));
+      el.dispatchEvent(new Event("change",{bubbles:true}));
+    });
   });
 })();
 </script>

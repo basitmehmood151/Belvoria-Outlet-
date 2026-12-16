@@ -619,6 +619,7 @@ nav.main a{padding:8px 10px;font-size:13.5px}
     <input id="rcUrl" type="url" placeholder="https://example.com/old-page" value="https://belvoriaoutlet.shop/" /></div>
     <div class="btnrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
       <button class="btn primary" id="rcRun" type="button">Trace redirects</button>
+      <button class="btn" id="bvTrySample" type="button">Try Sample</button>
       <button class="btn danger" id="rcClear" type="button">Clear</button>
     </div>
     <div class="stat-grid">
@@ -650,7 +651,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
   <h3>Features offered</h3><ul><li>Full redirect chain, hop by hop, with every status code</li><li>Final destination shown with its HTTP status</li><li>301, 302, 307 and 308 all recognised</li><li>Long chains and loops flagged instead of followed forever</li><li>Response time for the whole chain</li><li>No sign-up, no limit, nothing stored</li></ul>
   <h3>Frequently asked questions</h3>
     <div class="faq"><b>Is the redirect checker free?</b><p>Yes — 100% free, no sign-up and no daily limit.</p><b>How many redirects will it follow?</b><p>Up to 5. A longer chain is reported as an error — following it further would only waste time.</p><b>What is the difference between 301 and 302?</b><p>301 means moved permanently and passes nearly all ranking value. 302 means moved temporarily. A permanent move should use 301.</p><b>Why does my URL redirect in a loop?</b><p>Two pages redirect to each other, so the browser never lands. Break the loop by pointing one of them at the real final page.</p><b>Do redirect chains hurt SEO?</b><p>Yes, a little each hop: slower loading and a little less ranking value passed on. Short chains of one hop are fine.</p><b>Can I check a shortened link?</b><p>Yes — paste the short link and the tool shows where it really goes, which is the point of checking short links.</p><b>Is the URL I check stored or shared?</b><p>No. Nothing you type is stored — the tool follows the redirect chain and shows the result, and no account or personal data is attached to the check.</p><b>What should I do if my URL has more than 5 redirects?</b><p>Shorten the chain. The tool follows up to 5 hops and reports a longer chain as an error, and every extra hop costs loading time and a little ranking value. Point the old URLs straight at the final page so the chain is one hop.</p><b>Can I check many URLs at once?</b><p>No. The tool traces one URL per check — paste a URL, press Trace redirects, and read its chain. To audit a whole site, check the important URLs one at a time, starting with the ones that get the most traffic.</p><b>What is a bulk redirect checker?</b><p>A tool that checks many URLs for redirects at once. This page is not one — it traces one URL per check, up to 5 hops, and shows every 301 and 302 hop.</p><b>How do I check where a URL redirects to?</b><p>Paste the URL into the checker above and click Check. It follows the chain hop by hop and shows each 301 or 302 step with its status code, ending at the final destination URL — useful for shortened links, moved pages and http-to-https checks. It traces one URL at a time, free and with no sign-up.</p></div>
-  <div class="reltools"><h3>Related tools</h3><div class="links"><a href="/server-status-checker/">Server Status Checker — is the site up?</a><a href="/seo-score-checker/">SEO Score Checker — on-page SEO basics</a><a href="/dns-checker/">DNS Checker — look up DNS records</a></div></div>
+  <p class="hub-link"><a href="/website-tools/">Browse more Website Management & Tracking Tools on Belvoria</a></p>
+<div class="reltools"><h3>Related tools</h3><div class="links"><a href="/server-status-checker/">Server Status Checker — is the site up?</a><a href="/seo-score-checker/">SEO Score Checker — on-page SEO basics</a><a href="/dns-checker/">DNS Checker — look up DNS records</a></div></div>
 </article>
 
 
@@ -2730,6 +2732,22 @@ function bvValidDomain(v){
     document.getElementById('rcUrl').value='';
     ['rcHops','rcFinal','rcMs','rcVerdict'].forEach(function(id){document.getElementById(id).textContent='—';});
     document.getElementById('rcOut').innerHTML='';say('',true);
+  });
+})();
+</script>
+<script>
+(function(){
+  var values={"rcUrl": "http://belvoriaoutlet.shop/"};
+  var btn=document.getElementById("bvTrySample");
+  if(!btn)return;
+  btn.addEventListener("click",function(){
+    Object.keys(values).forEach(function(id){
+      var el=document.getElementById(id);
+      if(!el)return;
+      el.value=values[id];
+      el.dispatchEvent(new Event("input",{bubbles:true}));
+      el.dispatchEvent(new Event("change",{bubbles:true}));
+    });
   });
 })();
 </script>

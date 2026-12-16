@@ -682,6 +682,7 @@ nav.main a{padding:8px 10px;font-size:13.5px}
     <textarea id="ssHtml" rows="3" placeholder="Paste the page HTML here — the tool checks keyword stuffing, thin content and the link ratio from it"></textarea></div>
     <div class="btnrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
       <button class="btn primary" id="ssRun" type="button">Check spam signals</button>
+      <button class="btn" id="bvTrySample" type="button">Try Sample</button>
       <button class="btn danger" id="ssClear" type="button">Clear</button>
     </div>
     <div class="stat-grid">
@@ -723,7 +724,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
   <h3>Features offered</h3><ul><li>Check 8 measurable spam-risk signals for any URL</li><li>Every signal shown with its measured value</li><li>Low / Medium / High risk level from the count</li><li>Honest when a signal cannot be measured — no invented flags</li><li>No sign-up, no watermark, no daily limit</li></ul>
   <h3>Frequently asked questions</h3>
     <div class="faq"><b>Is this Moz Spam Score?</b><p>No. It is Belvoria’s own estimate from 8 measurable signals. Moz Spam Score uses 17 proprietary flags that no free tool can reproduce.</p><b>Does a High result mean the site is spam?</b><p>No — the signals are clues, not a verdict. A High result means several spam traits are present and the site deserves a closer look.</p><b>Does a Low result mean the site is safe?</b><p>No. A low count is reassuring but not proof — a scam site can look clean on these signals.</p><b>Why do some signals say Not measured?</b><p>Browsers cannot read most sites’ HTML directly. Paste the page HTML in the second box and the content signals (keyword stuffing, thin content, link ratio) will be measured.</p><b>Why is a brand-new honest site flagged?</b><p>New sites share traits with spam sites — young domain, no rank, not indexed yet. The flags fade as the site ages and gets noticed.</p><b>Is the check private?</b><p>The URL you type is sent to public RDAP, Tranco and the Belvoria API to run the check. No account or personal data is attached to it.</p><b>How do I check a spam score?</b><p>Type the URL into the box above and click Check spam signals. The tool measures 8 spam-risk signals and shows the count as a Low, Medium or High risk level, with every signal listed.</p><b>What is a good spam score?</b><p>A Low result - 0 or 1 raised signals out of 8 - is the best outcome. A Medium result deserves a closer look at which signals are raised, and a High result means several spam traits are present. Remember the score is a count of clues, not a verdict.</p><b>How can I lower my spam score?</b><p>Add HTTPS, fix redirect chains, publish real content, write naturally instead of stuffing one keyword, and link mainly to your own pages. Age and index presence improve over time as the site gets older and gets noticed.</p><b>Can I check my email for spam score with this tool?</b><p>Not directly. This tool checks a website URL or domain — it does not read email content, subject lines or spam trigger words. What it can do is check the domain behind your email address against the same 8 spam-risk signals, such as a very young domain, no HTTPS, no traffic rank or thin content. For the email message itself, use a dedicated email spam checker that reads your message text.</p><b>Can I check Moz Spam Score here?</b><p>No. This tool does not check moz spam score — it is Belvoria’s own estimate from 8 measurable signals, while Moz Spam Score uses 17 proprietary flags that no free tool can reproduce. To see a Moz score, use Moz’s own tool; use this free checker to see the 8 signals for any website URL, each shown with its measured value.</p><b>What is a checker spam score?</b><p>A checker spam score is simply the result a spam score checker gives for a URL: here, the count of raised signals out of 8, shown as a Low, Medium or High risk level. It is an estimate built from measurable clues, not a verdict — a High result means look closer, not that the site is spam.</p><b>Is the spam score checker free?</b><p>Yes — free, no sign-up, no watermark and no daily limit.</p><b>Does Google use this spam score?</b><p>No. This is Belvoria's own estimate from 8 measurable signals, and Google does not use it — or Moz Spam Score — in its rankings. Google runs its own spam detection; this score is a warning light for you to investigate, not a Google metric.</p><b>Can a High spam score get my site removed from Google?</b><p>Not by itself. The score is not a Google metric, so the number alone cannot remove a site — but the traits behind it, like thin content, keyword stuffing and bad redirects, can hurt rankings if Google's own systems flag them. Fix the raised signals and the risk falls.</p><b>How can I check the spam score of a website for free?</b><p>Paste the URL into the checker above and click Check. It measures 8 spam-risk signals and summarises them as a Low, Medium or High level, free and with no sign-up. It is Belvoria's own estimate, not Moz Spam Score, so read the individual signals rather than treating the level as a verdict.</p><b>What is a good spam score for a website?</b><p>Low is what you want: few or no raised signals. Medium means look closer at which signals fired — a new domain alone can cause it. High, with several signals together, is a reason to avoid buying, linking to or trusting the site until you have checked it by hand. The level here is Belvoria's own estimate, not Moz Spam Score.</p></div>
-  <div class="reltools"><h3>Related tools</h3><div class="links"><a href="/domain-authority-checker/">Domain Authority Checker</a><a href="/page-authority-checker/">Page Authority Checker</a><a href="/backlink-checker/">Backlink Checker</a><a href="/seo-score-checker/">SEO Score Checker</a></div></div>
+  <p class="hub-link"><a href="/seo-domain-tools/">Browse more SEO & Domain Tools on Belvoria</a></p>
+<div class="reltools"><h3>Related tools</h3><div class="links"><a href="/domain-authority-checker/">Domain Authority Checker</a><a href="/page-authority-checker/">Page Authority Checker</a><a href="/backlink-checker/">Backlink Checker</a><a href="/seo-score-checker/">SEO Score Checker</a></div></div>
 </article>
 
 
@@ -3286,6 +3288,22 @@ function bvValidDomain(v){
     ['ssScore','ssRisk','ssAge','ssRedirects'].forEach(function(id){document.getElementById(id).textContent='—';});
     document.getElementById('ssOut').innerHTML='';
     say('',true);
+  });
+})();
+</script>
+<script>
+(function(){
+  var values={"ssUrl": "belvoriaoutlet.shop"};
+  var btn=document.getElementById("bvTrySample");
+  if(!btn)return;
+  btn.addEventListener("click",function(){
+    Object.keys(values).forEach(function(id){
+      var el=document.getElementById(id);
+      if(!el)return;
+      el.value=values[id];
+      el.dispatchEvent(new Event("input",{bubbles:true}));
+      el.dispatchEvent(new Event("change",{bubbles:true}));
+    });
   });
 })();
 </script>

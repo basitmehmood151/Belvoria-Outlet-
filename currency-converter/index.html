@@ -929,7 +929,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
       <div style="font-size:30px;font-weight:800" id="fxResult">—</div>
       <div style="color:var(--muted);font-size:13.5px;margin-top:6px" id="fxRate">—</div>
       <div style="font-size:13px;margin-top:8px" id="fxStatus">Loading live rates…</div>
-      <div class="dl-row" style="justify-content:center"><button class="btn small" id="fxSwap">Swap currencies</button><button class="btn small" id="fxCopy">Copy result</button><button class="btn small" id="fxRefresh">Refresh rates</button></div>
+      <div class="dl-row" style="justify-content:center"><button class="btn" id="bvTrySample" type="button">Try Sample</button>
+      <button class="btn small" id="fxSwap">Swap currencies</button><button class="btn small" id="fxCopy">Copy result</button><button class="btn small" id="fxRefresh">Refresh rates</button></div>
     </div>
     <h3 style="margin:18px 0 10px;font-size:15px">Popular conversions from <span id="fxPopBase">USD</span></h3>
     <div class="stat-grid" id="fxPopular"></div>
@@ -986,7 +987,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
     <b>How does currency conversion work?</b><p>Pick the two currencies, enter an amount, and the tool multiplies it by the mid-market rate. The result shows both directions, with a quick table from 1 to 10,000.</p>
     <b>Which currencies can I convert?</b><p>30+ major world currencies, with USD as the default — including EUR, PKR and INR. Pick any pair from the dropdowns above.</p>
     <b>Are the exchange rates here the same as my bank's rate?</b><p>No. The rates here are indicative mid-market reference rates; banks and transfer services add a markup of typically 2–6%, so confirm the final rate with your provider before sending money.</p><b>How do I use the currency converter USD to EUR?</b><p>Pick US dollars (USD) and euros (EUR), type the amount, and the result appears at the live mid-market rate. Your bank’s rate will differ slightly — banks add a margin to the mid-market rate.</p></div>
-    <div class="reltools"><h3>Related tools</h3><div class="links"><a href="/invoice-generator/">Invoice Maker — bill in 150+ currencies</a><a href="/word-counter/">Word Counter — proposals for international clients</a></div></div>
+    <p class="hub-link"><a href="/calculator-developer-tools/">Browse more Calculators, Finance & Developer Tools on Belvoria</a></p>
+<div class="reltools"><h3>Related tools</h3><div class="links"><a href="/invoice-generator/">Invoice Maker — bill in 150+ currencies</a><a href="/word-counter/">Word Counter — proposals for international clients</a></div></div>
   </article>
   
 </section>
@@ -2483,6 +2485,22 @@ if(document.getElementById('view-currency').classList.contains('active'))fxStart
 (function(){
   var id=(location.hash||'').replace('#','');
   if(id&&document.getElementById('view-'+id)){openView(id);}
+})();
+</script>
+<script>
+(function(){
+  var values={"fxAmount": "250", "fxFrom": "USD", "fxTo": "GBP"};
+  var btn=document.getElementById("bvTrySample");
+  if(!btn)return;
+  btn.addEventListener("click",function(){
+    Object.keys(values).forEach(function(id){
+      var el=document.getElementById(id);
+      if(!el)return;
+      el.value=values[id];
+      el.dispatchEvent(new Event("input",{bubbles:true}));
+      el.dispatchEvent(new Event("change",{bubbles:true}));
+    });
+  });
 })();
 </script>
 </body>

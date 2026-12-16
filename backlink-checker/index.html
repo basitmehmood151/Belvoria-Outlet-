@@ -664,6 +664,7 @@ nav.main a{padding:8px 10px;font-size:13.5px}
     <input id="blDomain" type="text" placeholder="example.com" value="belvoriaoutlet.shop" /></div>
     <div class="btnrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
       <button class="btn primary" id="blRun" type="button">Check backlinks</button>
+      <button class="btn" id="bvTrySample" type="button">Try Sample</button>
       <button class="btn danger" id="blClear" type="button">Clear</button>
     </div>
     <div class="stat-grid">
@@ -715,7 +716,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
   <h3>Features offered</h3><ul><li>Check a public-index sample of pages mentioning any domain</li><li>Shows each source separately, with honest notes</li><li>Confirms whether the homepage is in the public web index</li><li>No sign-up, no watermark, no daily limit</li><li>Never invents backlinks that were not found</li></ul>
   <h3>Frequently asked questions</h3>
     <div class="faq"><b>Is this a complete list of backlinks?</b><p>No. It is a partial public-index sample. A complete list needs a paid crawler database such as Ahrefs, Moz or Majestic.</p><b>Why does it say the search is not configured?</b><p>The web search behind this tool needs free Google Custom Search keys, which are not set yet. Until they are, that source cannot contribute — the page says so instead of inventing results.</p><b>Why does a site show zero mentions?</b><p>Either the site has no public mentions yet, or the public indexes have not picked them up. New sites often show nothing for weeks.</p><b>Can I check my competitor’s backlinks?</b><p>You can check any domain the same way — the sample is public information.</p><b>Does this tool build backlinks for me?</b><p>No. It only checks what exists. Backlinks are earned with useful content and tools, not bought.</p><b>Is the check private?</b><p>The domain you type is sent to the Belvoria API to run the check. No account or personal data is attached to it.</p><b>How do I check backlinks of a website for free?</b><p>Type the domain into the box above and click Check backlinks. You get a free public-index sample of pages that mention or link to the domain - up to 10 sample pages, with no sign-up. A complete list needs a paid crawler database.</p><b>How can I see backlinks of a specific URL?</b><p>Run a domain check first, then open the sample pages and look for the exact URL in the link or snippet. This tool reports a domain-level sample, so a full list of links to one exact page needs a paid crawler database such as Ahrefs, Moz or Majestic.</p><b>What is a free inbound link checker?</b><p>A free inbound link checker shows a sample of the links pointing to a website, using public indexes instead of a paid crawl database. This tool is one: it shows up to 10 public-index sample pages that mention or link to the domain you enter.</p><b>Can this broken backlink checker tell me if a link is broken?</b><p>Not directly. This tool shows a public-index sample of pages that link to a domain; it does not test whether each link still works. To find a broken backlink, open the sample pages and follow the links to your domain — if the page they point to is gone or returns a 404, the link is broken. Restore the page or set up a redirect so the link keeps working.</p><b>Is the backlink checker free?</b><p>Yes — free, no sign-up, no watermark and no daily limit. You can check as many domains as you like.</p><b>Why do different backlink checkers show different numbers?</b><p>Because each checker reads a different index. This tool shows a partial public-index sample of up to 10 pages, while paid tools crawl the web with their own databases — so the numbers rarely match exactly, and a smaller number here does not mean the links do not exist.</p><b>How often should I check my backlinks?</b><p>Every few weeks is enough. Public indexes pick up new links slowly — new sites often show nothing for weeks — so checking daily only adds noise.</p><b>Can I check backlinks of a competitor website for free?</b><p>Yes — enter the competitor domain above and you get a public-index sample of pages that mention or link to it, with titles and snippets you can open. It is a sample, not their complete backlink list; a full database needs a paid crawler such as Ahrefs or Moz.</p><b>How do I find backlinks to my website for free?</b><p>Enter your domain in the checker above and click Check. You get a public-index sample of pages that mention or link to your site, with titles and snippets. Open a few to confirm the links are real. It is a sample, not a complete backlink list — a full database needs a paid crawler such as Ahrefs or Moz.</p></div>
-  <div class="reltools"><h3>Related tools</h3><div class="links"><a href="/domain-authority-checker/">Domain Authority Checker</a><a href="/keyword-position-checker/">Keyword Position Checker</a><a href="/seo-score-checker/">SEO Score Checker</a><a href="/index-checker/">Index Checker</a></div></div>
+  <p class="hub-link"><a href="/seo-domain-tools/">See the full SEO & Domain Tools collection</a></p>
+<div class="reltools"><h3>Related tools</h3><div class="links"><a href="/domain-authority-checker/">Domain Authority Checker</a><a href="/keyword-position-checker/">Keyword Position Checker</a><a href="/seo-score-checker/">SEO Score Checker</a><a href="/index-checker/">Index Checker</a></div></div>
 </article>
 
 
@@ -3215,6 +3217,22 @@ function bvValidDomain(v){
     ['blMentions','blIndexed','blSample','blStat'].forEach(function(id){document.getElementById(id).textContent='—';});
     document.getElementById('blOut').innerHTML='';
     say('',true);
+  });
+})();
+</script>
+<script>
+(function(){
+  var values={"blDomain": "belvoriaoutlet.shop"};
+  var btn=document.getElementById("bvTrySample");
+  if(!btn)return;
+  btn.addEventListener("click",function(){
+    Object.keys(values).forEach(function(id){
+      var el=document.getElementById(id);
+      if(!el)return;
+      el.value=values[id];
+      el.dispatchEvent(new Event("input",{bubbles:true}));
+      el.dispatchEvent(new Event("change",{bubbles:true}));
+    });
   });
 })();
 </script>

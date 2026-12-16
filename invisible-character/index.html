@@ -630,7 +630,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
       <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
         <select id="invPick" aria-label="Invisible character to generate"></select>
         <input id="invCount" type="number" min="1" max="500" value="10" style="max-width:110px" aria-label="Count" />
-        <button class="btn primary" id="invGen" type="button">Generate</button>
+        <button class="btn" id="bvTrySample" type="button">Try Sample</button>
+      <button class="btn primary" id="invGen" type="button">Generate</button>
         <button class="btn" id="invCopyAll" type="button">Copy all</button>
       </div></div>
       <div class="field"><label for="invOut">Generated blank text (looks empty — it is not)</label><textarea id="invOut" rows="3" readonly placeholder="Generated invisible characters appear here…"></textarea></div>
@@ -668,7 +669,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
   <h3>Features offered</h3><ul><li>Six invisible characters with one-click copy</li><li>Generate up to 500 blank characters at once</li><li>Live counter — see exactly how many you copied</li><li>Code points shown for every character</li><li>No sign-up, no upload, no watermark</li></ul>
   <h3>Frequently asked questions</h3>
     <div class="faq"><b>What is an invisible character?</b><p>A Unicode character with no visible shape. It occupies a position in text and apps count it, but nothing appears on screen.</p><b>Can I use an invisible Fortnite character in my Fortnite name?</b><p>Yes. Copy an invisible character here — Hangul Filler (U+3164) works in the most apps — and paste it into the display-name field in your Epic Games account settings, where Fortnite names are changed. The name then looks blank or shows only the visible part. Epic may reject a name made only of invisible characters, or strip them, so test it first and keep a visible character in the name if it is rejected. This tool only copies the blank character — it does not change your Fortnite account for you.</p><b>How do I copy blank text?</b><p>Press Copy on any card above — one invisible character goes to your clipboard. For a longer blank string, use the generator and Copy all.</p><b>Why does the box look empty?</b><p>Because the characters are invisible by design. The character counter shows they are really there.</p><b>Will blank text work on Instagram or WhatsApp?</b><p>Usually yes — Hangul Filler (U+3164) and Braille Blank (U+2800) work in the most apps. Some platforms strip zero-width characters, so test first.</p><b>How many invisible characters can I generate?</b><p>Up to 500 at once with the generator on this page.</p><b>Is the invisible character tool free?</b><p>Yes — 100% free, no sign-up and no daily limit.</p><b>Can I send a blank message on WhatsApp?</b><p>Yes — copy an invisible character here, paste it into the message box and send. WhatsApp shows an apparently empty message. Hangul Filler (U+3164) works best; if the app trims it, try Braille Blank (U+2800).</p><b>Why is my blank username rejected?</b><p>Some apps strip zero-width characters or reject a name made only of invisible characters. Try Hangul Filler (U+3164) or Braille Blank (U+2800) instead — they survive in the most apps.</p><b>What is the difference between U+3164 and a zero-width space?</b><p>U+3164 (Hangul Filler) is a full-width blank character that most apps keep, while U+200B (zero-width space) has no width at all and is often removed when a message is saved. For blank usernames and bios, U+3164 is the safer pick.</p><b>Can I use a blank name in PUBG or Free Fire?</b><p>Try Hangul Filler (U+3164): copy it here and paste it into the game's display-name field. It works in most apps, but some games strip invisible characters or reject a name made only of them — if it is rejected, try Braille Blank (U+2800) instead.</p><b>What is the difference between an invisible character and a normal space?</b><p>A space is a separator that most apps trim from the start or end of a name and collapse inside text, so a name made only of spaces is rejected as empty. An invisible character is a real Unicode character with no visible shape — apps count it as text, so a name or message made of it looks blank but is not empty.</p></div>
-  <div class="reltools"><h3>Related tools</h3><div class="links"><a href="/small-text-generator/">Small Text Generator — tiny unicode text</a><a href="/uppercase-to-lowercase/">Case Converter — change text case</a><a href="/word-counter/">Word Counter — count words and characters</a></div></div>
+  <p class="hub-link"><a href="/text-writing-tools/">More free tools: Text & Writing Tools</a></p>
+<div class="reltools"><h3>Related tools</h3><div class="links"><a href="/small-text-generator/">Small Text Generator — tiny unicode text</a><a href="/uppercase-to-lowercase/">Case Converter — change text case</a><a href="/word-counter/">Word Counter — count words and characters</a></div></div>
 </article>
 
 
@@ -2586,6 +2588,22 @@ function bvDecodeBinary(v){
       copiedTotal+=out.value.length;
       document.getElementById('invCopied').textContent=copiedTotal;
       say(out.value.length+' invisible characters copied.');});});
+})();
+</script>
+<script>
+(function(){
+  var values={"invCount": "25"};
+  var btn=document.getElementById("bvTrySample");
+  if(!btn)return;
+  btn.addEventListener("click",function(){
+    Object.keys(values).forEach(function(id){
+      var el=document.getElementById(id);
+      if(!el)return;
+      el.value=values[id];
+      el.dispatchEvent(new Event("input",{bubbles:true}));
+      el.dispatchEvent(new Event("change",{bubbles:true}));
+    });
+  });
 })();
 </script>
 </body>

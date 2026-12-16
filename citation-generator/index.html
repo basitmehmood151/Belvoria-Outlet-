@@ -647,6 +647,7 @@ nav.main a{padding:8px 10px;font-size:13.5px}
       <button class="btn primary" id="ctGen" type="button">Generate Citation</button>
       <button class="btn" id="ctCopy" type="button">Copy citation</button>
       <button class="btn" id="ctDl" type="button">Download TXT</button>
+      <button class="btn" id="bvTrySample" type="button">Try Sample</button>
       <button class="btn danger" id="ctClear" type="button">Clear</button>
     </div>
     <div class="field"><label>Your citation</label><div id="ctOut" style="background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:14px 16px;font-size:15px;line-height:1.7;min-height:64px">Fill in the fields above and press Generate Citation.</div></div>
@@ -676,7 +677,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
   <h3>Features offered</h3><ul><li>APA 7th, MLA 9th and Chicago 17th (author-date)</li><li>Books, websites and journal articles</li><li>Italic titles rendered in the preview</li><li>Copy in one click or download as TXT</li><li>Empty fields are left out — nothing is invented</li></ul>
   <h3>Frequently asked questions</h3>
     <div class="faq"><b>Which citation style should I use?</b><p>Use the one your teacher, university or journal asks for: APA for psychology and social sciences, MLA for literature and humanities, Chicago for history and publishing.</p><b>Is the citation generator free?</b><p>Yes — 100% free, no sign-up and no daily limit.</p><b>Are the citations guaranteed correct?</b><p>They follow the standard rules of each style, but always double-check against your institution’s official guide — local rules differ.</p><b>Can I cite a website?</b><p>Yes — choose Website, add the page title, site name, URL and the date you accessed it.</p><b>What if there is no author?</b><p>Leave the author blank. The citation starts with the title instead.</p><b>Is my information uploaded anywhere?</b><p>No. Citations are generated locally in your browser.</p><b>Can I download my citation?</b><p>Yes. After generating, copy it in one click or download it as a TXT file to keep with your notes. The preview shows the citation with italic titles exactly as it will appear.</p><b>What if my source has no publication date?</b><p>Leave the year blank. The citation will show "n.d." (no date) in place of the year, which is the standard way APA and MLA handle a missing date.</p><b>Does it create in-text citations too?</b><p>No. This tool builds the full reference-list citation — the entry that goes at the end of your paper in APA, MLA or Chicago style. For an in-text citation, use the author and year from the generated entry, for example (Khan, 2024) in APA.</p><b>What is an APA style citation generator?</b><p>A tool that builds citations in APA 7th style — author, date, title and source, formatted exactly as APA asks — from the details you type in. This one also does MLA and Chicago.</p><b>How do I cite a course syllabus in APA?</b><p>Cite the instructor as the author, the course name and number as the title, and the university as the site or publisher, with the year. Add the URL only if the syllabus is public; if it sits behind a login, leave the URL out. Enter those pieces in the generator above and check the result against your style guide.</p><b>How do I cite a website in APA 7th edition?</b><p>Give the author (or the organisation if there is no named author), the year, the page title in sentence case, the site name, and the URL. For example: World Health Organization. (2026). Physical activity. WHO. https://example.org/activity Enter those pieces in the generator above, choose APA, and check the result against your style guide before submitting.</p></div>
-  <div class="reltools"><h3>Related tools</h3><div class="links"><a href="/word-counter/">Word Counter — count words for essays</a><a href="/text-summarizer/">Text Summarizer — shorten long readings</a><a href="/online-text-editor/">Online Text Editor — draft and download</a></div></div>
+  <p class="hub-link"><a href="/text-writing-tools/">More free tools: Text & Writing Tools</a></p>
+<div class="reltools"><h3>Related tools</h3><div class="links"><a href="/word-counter/">Word Counter — count words for essays</a><a href="/text-summarizer/">Text Summarizer — shorten long readings</a><a href="/online-text-editor/">Online Text Editor — draft and download</a></div></div>
 </article>
 
 
@@ -2624,6 +2626,22 @@ function bvDecodeBinary(v){
   document.getElementById('ctClear').addEventListener('click',function(){
     ['ctFirst','ctLast','ctTitle','ctYear','ctPub','ctVol','ctIssue','ctPages','ctUrl','ctAccess'].forEach(function(id){document.getElementById(id).value='';});
     out.textContent='Fill in the fields above and press Generate Citation.';plain='';say('Cleared.');});
+})();
+</script>
+<script>
+(function(){
+  var values={"ctType": "website", "ctStyle": "apa", "ctFirst": "Jane", "ctLast": "Smith", "ctTitle": "How to Cite a Website Correctly", "ctYear": "2025", "ctPub": "Belvoria Tools", "ctUrl": "https://belvoriaoutlet.shop/citation-generator/", "ctAccess": "2025-01-15"};
+  var btn=document.getElementById("bvTrySample");
+  if(!btn)return;
+  btn.addEventListener("click",function(){
+    Object.keys(values).forEach(function(id){
+      var el=document.getElementById(id);
+      if(!el)return;
+      el.value=values[id];
+      el.dispatchEvent(new Event("input",{bubbles:true}));
+      el.dispatchEvent(new Event("change",{bubbles:true}));
+    });
+  });
 })();
 </script>
 </body>

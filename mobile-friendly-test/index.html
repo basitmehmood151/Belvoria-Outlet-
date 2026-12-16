@@ -664,6 +664,7 @@ nav.main a{padding:8px 10px;font-size:13.5px}
     <div class="btnrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
       <button class="btn primary" id="mfRun" type="button">Test Mobile Friendliness</button>
       <button class="btn" id="mfAnalyse" type="button">Analyse pasted HTML</button>
+      <button class="btn" id="bvTrySample" type="button">Try Sample</button>
       <button class="btn danger" id="mfClear" type="button">Clear</button>
     </div>
     <h3 style="margin:16px 0 8px">Phone preview (360 px wide)</h3>
@@ -713,7 +714,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
   <h3>Features offered</h3><ul><li>Mobile score out of 100 with a per-check table</li><li>Viewport meta, media queries, font sizes, tap targets, wide images</li><li>360 px phone-width preview of the real page</li><li>Paste-HTML mode when the site blocks direct reading</li><li>Plain verdict: Mobile friendly, Mostly friendly, or Not friendly</li><li>No sign-up, no watermark, no daily limit</li></ul>
   <h3>Frequently asked questions</h3>
     <div class="faq"><b>Is this Google's Mobile-Friendly Test?</b><p>No. Google has no public API for its test, so no free tool can reproduce it. This is Belvoria's own basic check of the same things Google looks for — viewport, responsive CSS, readable text, tappable buttons.</p><b>Why does it ask me to paste the HTML?</b><p>Because browsers block direct reading of most sites' HTML (a security rule called CORS). Pasting the HTML is the honest way around it — open the page, press Ctrl+U, copy, paste.</p><b>What score counts as mobile friendly?</b><p>80 or above on this check. Below 60, the page has real problems a phone user will notice.</p><b>Does the preview show the page exactly as a phone does?</b><p>Roughly. It shows the page at 360 px wide, but it cannot reproduce touch scrolling, pop-ups or a real phone's rendering. Always check on an actual phone too.</p><b>Does it work for any website?</b><p>Yes, any public URL. Private or local addresses (localhost, internal networks) are blocked for safety.</p><b>Is the URL I type stored?</b><p>No. It is sent to the Belvoria API to run the check and is not stored or shared.</p><b>How do I test my site for mobile friendliness?</b><p>Paste your page URL into the box above and click Test Mobile Friendliness. You get a score out of 100, a table of passed and failed checks, and a 360 px phone preview. Fix the failed checks first, then test again. The test is free and needs no sign-up.</p><b>Can I test any website, or only my own?</b><p>Any public website. Paste any URL — a competitor's site, a client's site, or a page you are about to link to — and the test runs the same way. Private or local addresses are blocked for safety.</p><b>My site failed the test — what should I fix first?</b><p>Start with the viewport meta tag: add &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt; to the page head. That one line fixes most failures. Next, add responsive CSS with @media rules, raise body text to 16 px, and make buttons at least 44 px tall. Then test again.</p><b>Is the mobile friendly test free?</b><p>Yes — free, no sign-up, no watermark and no daily limit. You can test as many public URLs as you like.</p><b>Can I test a page that is not live yet, like localhost?</b><p>Not by URL: private and local addresses (localhost, internal networks) are blocked for safety. But you can still check the page — open it, copy its HTML (Ctrl+U), and paste it into the HTML box to analyse it.</p><b>If my site passes this test, will Google rank it higher?</b><p>A pass means the page meets the mobile basics Google looks for, which is one ranking signal — but content, links and speed matter too, so a pass alone does not guarantee a higher position. Fix the failed checks first, then work on the rest of the page.</p><b>What is a mobile friendly test website?</b><p>This page’s own check for phones: paste a URL or HTML and it tests the viewport, responsive layout, readable text and tap targets. It is not Google’s test — Google retired its Mobile-Friendly Test.</p><b>How do I check if a website is mobile friendly for free?</b><p>Paste the page URL into the test above and click Check. It scores the mobile basics out of 100 — viewport, responsive layout, readable text and tap targets — and shows a 360 px phone preview. It is Belvoria's own basic check, not Google's retired Mobile-Friendly Test, which has no public API.</p><b>What are the most common reasons a website fails a mobile friendly test?</b><p>A missing viewport meta tag, a fixed-width layout that forces sideways scrolling, text too small to read without zooming, and buttons or links packed too close together to tap. This test scores those basics out of 100 and shows a 360 px phone preview. It is Belvoria's own basic check, not Google's retired Mobile-Friendly Test. Once the layout passes, check loading speed too with the <a href="/page-speed-test/">page speed test</a>.</p></div>
-  <div class="reltools"><h3>Related tools</h3><div class="links"><a href="/seo-score-checker/">Website SEO Score Checker</a><a href="/page-speed-test/">Page Speed Test</a><a href="/website-page-snooper/">Website Page Snooper</a><a href="/html-viewer/">HTML Viewer</a></div></div>
+  <p class="hub-link"><a href="/website-tools/">More free tools: Website Management & Tracking Tools</a></p>
+<div class="reltools"><h3>Related tools</h3><div class="links"><a href="/seo-score-checker/">Website SEO Score Checker</a><a href="/page-speed-test/">Page Speed Test</a><a href="/website-page-snooper/">Website Page Snooper</a><a href="/html-viewer/">HTML Viewer</a></div></div>
 </article>
 
 
@@ -3029,6 +3031,22 @@ async function bvWaybackClosest(url){
     ['mfScore','mfViewport','mfMedia','mfVerdict'].forEach(function(id){document.getElementById(id).textContent='—';});
     document.getElementById('mfOut').innerHTML='';
     say('',true);
+  });
+})();
+</script>
+<script>
+(function(){
+  var values={"mfUrl": "https://belvoriaoutlet.shop/"};
+  var btn=document.getElementById("bvTrySample");
+  if(!btn)return;
+  btn.addEventListener("click",function(){
+    Object.keys(values).forEach(function(id){
+      var el=document.getElementById(id);
+      if(!el)return;
+      el.value=values[id];
+      el.dispatchEvent(new Event("input",{bubbles:true}));
+      el.dispatchEvent(new Event("change",{bubbles:true}));
+    });
   });
 })();
 </script>

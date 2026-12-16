@@ -698,7 +698,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
           <div class="field"><label>Layout</label><select id="thLayout" aria-label="Layout"><option value="left">Text left</option><option value="center">Text center</option><option value="bottom">Text bottom</option></select></div>
           <div class="field"><label>Background photo</label><input type="file" id="thImg" accept="image/*"></div>
         </div>
-        <div class="dl-row"><button class="btn primary" id="thDownload">Download thumbnail PNG</button><button class="btn" id="thClearImg">Remove photo</button></div>
+        <div class="dl-row"><button class="btn" id="bvTrySample" type="button">Try Sample</button>
+      <button class="btn primary" id="thDownload">Download thumbnail PNG</button><button class="btn" id="thClearImg">Remove photo</button></div>
         <div class="msg" id="thMsg"></div>
       </div>
       <div><canvas id="thCanvas" width="1280" height="720" class="preview"></canvas>
@@ -782,7 +783,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
     <b>Does the thumbnail maker also write my title and description?</b><p>Yes. Alongside the thumbnail canvas it generates click-worthy titles, a video description and SEO tags, with a counter that keeps the tags inside YouTube's 500-character limit.</p>
     <b>Can I download the thumbnail as a JPG instead of a PNG?</b><p>No — the download is a PNG at 1280×720, and there is no JPG export option. YouTube accepts PNG thumbnails, so the file is ready to upload as it is.</p>
     <b>Is this an AI thumbnail maker for YouTube?</b><p>Not in the image-generation sense — this tool does not create a thumbnail from a text prompt. You design the thumbnail yourself on the canvas (text, colours, layout, photo) and export it at 1280×720, then generate titles, a description and tags on the same page. Everything runs in your browser, free, with no watermark.</p></div>
-    <div class="reltools"><h3>Related tools</h3><div class="links"><a href="/reels-safe-zone-checker/">Safe-Zone Checker — framing for Shorts &amp; Reels</a><a href="/word-counter/">Word Counter — check title &amp; description length</a><a href="/compress-images/">Image Compressor — shrink photos for upload</a></div></div>
+    <p class="hub-link"><a href="/ai-creator-tools/">More free tools: AI & Creator Tools</a></p>
+<div class="reltools"><h3>Related tools</h3><div class="links"><a href="/reels-safe-zone-checker/">Safe-Zone Checker — framing for Shorts &amp; Reels</a><a href="/word-counter/">Word Counter — check title &amp; description length</a><a href="/compress-images/">Image Compressor — shrink photos for upload</a></div></div>
   </article>
 
 
@@ -2500,6 +2502,22 @@ if(document.getElementById('view-currency').classList.contains('active'))fxStart
 (function(){
   var id=(location.hash||'').replace('#','');
   if(id&&document.getElementById('view-'+id)){openView(id);}
+})();
+</script>
+<script>
+(function(){
+  var values={"thText": "7 Free Tools Nobody Told You About", "thText2": "WATCH THIS FIRST", "seoTopic": "free online tools for creators", "seoChannel": "Belvoria Tools"};
+  var btn=document.getElementById("bvTrySample");
+  if(!btn)return;
+  btn.addEventListener("click",function(){
+    Object.keys(values).forEach(function(id){
+      var el=document.getElementById(id);
+      if(!el)return;
+      el.value=values[id];
+      el.dispatchEvent(new Event("input",{bubbles:true}));
+      el.dispatchEvent(new Event("change",{bubbles:true}));
+    });
+  });
 })();
 </script>
 </body>

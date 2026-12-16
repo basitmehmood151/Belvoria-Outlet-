@@ -636,6 +636,7 @@ nav.main a{padding:8px 10px;font-size:13.5px}
     <div class="btnrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
       <button class="btn primary" id="fnRun" type="button">Generate names</button>
       <button class="btn" id="fnCopyAll" type="button">Copy all</button>
+      <button class="btn" id="bvTrySample" type="button">Try Sample</button>
       <button class="btn danger" id="fnClear" type="button">Clear</button>
     </div>
     <div id="fnList" style="margin-top:6px"></div>
@@ -665,7 +666,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
   <h3>Features offered</h3><ul><li>Five name styles: US, UK, Pakistan, India, International</li><li>Female, Male or Any gender</li><li>1, 5 or 10 names per batch — no repeats inside a batch</li><li>Copy one name or the whole list</li><li>Clearly labelled fictional — never presented as real people</li><li>No sign-up, no upload, nothing stored</li></ul>
   <h3>Frequently asked questions</h3>
     <div class="faq"><b>Is the fake name generator free?</b><p>Yes — 100% free, no sign-up and no daily limit.</p><b>Are these the names of real people?</b><p>No. Names are randomly combined from lists of common first and last names. If one matches a real person, that is coincidence.</p><b>Can I use a generated name to sign up somewhere?</b><p>No. Use generated names only for testing, placeholders and sample data — never to impersonate someone or to create an account in a false name.</p><b>How many names can I generate?</b><p>1, 5 or 10 per click. Press Generate again for a fresh batch.</p><b>Can I get email addresses or phone numbers too?</b><p>No — this tool generates names only. A name is enough for most test data and mockups.</p><b>Can I get a list of fake names at once?</b><p>Yes — pick 5 or 10 names per batch and press Generate names. Press Copy all to copy the whole list, one name per line, ready to paste into a spreadsheet or a test database.</p><b>Can I use fake names for testing my app or website?</b><p>Yes — that is their main purpose. Use them to fill test databases, signup forms and demo accounts. Never use a generated name to pretend to be a real person or to create an account in a false name.</p><b>Is anything I generate stored?</b><p>No. Generation runs entirely in your browser and nothing is sent anywhere.</p><b>Can I generate Pakistani or Indian names?</b><p>Yes. Pick Pakistan, India, US, UK or mixed International in the name style menu, and choose Female, Male or Any gender. Each batch gives 1, 5 or 10 names with no repeats inside a batch.</p><b>Can I generate a full fake identity — address, date of birth, email?</b><p>No. This tool generates names only — no addresses, dates of birth, email addresses or phone numbers. A name is enough for most test data and mockups, and a full fake identity should never be used to impersonate someone.</p><b>Can I generate fake character names for a story?</b><p>Yes. Pick the region and gender that fit your character, generate a list of 10 names, and choose the one that sounds right. The names are combinations of common first and last names, so they read like everyday people rather than fantasy names.</p><b>Can I generate fake names in bulk for testing forms?</b><p>Yes. Generate a list of names at once, copy the ones you need, and paste them into your test forms, sample user lists or mockups. The names are fictional combinations of common first and last names — use them for testing and placeholders, never to impersonate a real person or open false accounts.</p></div>
-  <div class="reltools"><h3>Related tools</h3><div class="links"><a href="/credit-card-generator/">Test Credit Card Generator — Luhn-valid test numbers</a><a href="/json-viewer/">JSON Viewer — format and explore JSON</a><a href="/word-counter/">Word Counter — count words and reading time</a></div></div>
+  <p class="hub-link"><a href="/ai-creator-tools/">See the full AI & Creator Tools collection</a></p>
+<div class="reltools"><h3>Related tools</h3><div class="links"><a href="/credit-card-generator/">Test Credit Card Generator — Luhn-valid test numbers</a><a href="/json-viewer/">JSON Viewer — format and explore JSON</a><a href="/word-counter/">Word Counter — count words and reading time</a></div></div>
 </article>
 
 
@@ -2682,6 +2684,22 @@ async function bvFetchHtml(url){
   });
   document.getElementById('fnClear').addEventListener('click',function(){
     last=[];document.getElementById('fnList').innerHTML='';say('',true);
+  });
+})();
+</script>
+<script>
+(function(){
+  var values={"fnGender": "any", "fnRegion": "intl", "fnCount": "10"};
+  var btn=document.getElementById("bvTrySample");
+  if(!btn)return;
+  btn.addEventListener("click",function(){
+    Object.keys(values).forEach(function(id){
+      var el=document.getElementById(id);
+      if(!el)return;
+      el.value=values[id];
+      el.dispatchEvent(new Event("input",{bubbles:true}));
+      el.dispatchEvent(new Event("change",{bubbles:true}));
+    });
   });
 })();
 </script>

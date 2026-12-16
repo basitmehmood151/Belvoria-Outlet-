@@ -653,6 +653,7 @@ nav.main a{padding:8px 10px;font-size:13.5px}
     <input id="fbUrl" type="text" placeholder="https://www.facebook.com/username or username" value="https://www.facebook.com/facebook" /></div>
     <div class="btnrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
       <button class="btn primary" id="fbRun" type="button">Find Facebook ID</button>
+      <button class="btn" id="bvTrySample" type="button">Try Sample</button>
       <button class="btn danger" id="fbClear" type="button">Clear</button>
     </div>
     <div class="stat-grid">
@@ -694,7 +695,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
   <h3>Features offered</h3><ul><li>Reads the page for profile_id, pageID, entity_id and fb://profile/ values</li><li>Shows the evidence for every ID it returns</li><li>One-click copy and a verify link for the ID</li><li>Exact manual steps when the ID is not visible</li><li>Never invents an ID — says so when none can be found</li><li>No sign-up, no watermark, no daily limit</li></ul>
   <h3>Frequently asked questions</h3>
     <div class="faq"><b>Is this Facebook ID finder really free?</b><p>Yes. There is no sign-up, no daily limit and no watermark.</p><b>Why did it not find the ID?</b><p>Because Facebook did not include the ID in the part of the page the tool can read. That is normal for personal profiles. Follow the manual steps shown on the page — they work for almost every profile and page.</p><b>Can I find the ID of any profile?</b><p>Only if it is visible in the page or in the page source. There is no free public lookup for profile IDs — any tool that claims to find any ID is guessing.</p><b>Is the ID the same as the username?</b><p>No. The username is the name in the URL (facebook.com/username). The numeric ID is a long number underneath it that never changes, even if the username does.</p><b>How do I verify an ID is correct?</b><p>Open facebook.com/profile.php?id= followed by the number. It should open the same profile or page.</p><b>Is the URL I type stored?</b><p>No. The URL is read directly by your browser — it is never sent to the Belvoria API or any other server, and it is not stored or shared.</p><b>How do I find my Facebook ID?</b><p>Open your own profile, copy its URL, paste it into the box above and click Find Facebook ID. If the automatic lookup cannot see the ID, follow the manual steps on the page: view the page source (Ctrl+U) and search for profile_id — the number next to it is your ID.</p><b>Can I find the ID of a Facebook page?</b><p>Yes — pages are easier than profiles, because they usually show their ID in the page data. Paste the page URL and the lookup will usually return it directly. For a page you manage, the ID is also shown in Settings → Page setup.</p><b>Why do some ID finder sites always return a number?</b><p>Because they guess. There is no free public lookup for profile IDs, and Facebook hides most of them — so a site that always returns an ID is making one up. A made-up ID points at the wrong account or at nobody at all. This tool returns an ID only when it can actually read one, and says so when it cannot.</p><b>What is a Facebook ID used for?</b><p>The numeric ID is how Facebook itself identifies an account, and developers use it to embed a page on a website, call the Graph API, and connect a page to apps, chatbots and comment plugins. It never changes, so it is safer to store than a username — a page can rename itself, but its ID stays the same.</p><b>Do I need to log in to Facebook to use this tool?</b><p>No — the tool never asks you to log in to Facebook. It reads the page your browser can see, which is why the ID is often hidden for personal profiles; in that case, follow the manual steps on the page.</p><b>Is it safe to share my Facebook numeric ID?</b><p>The numeric ID is an identifier, not a password — knowing it does not log anyone into your account. It is used to identify a page for embeds, chatbots and plugins, so treat it like a username: fine to share where an app needs it, but it does not prove you own the page.</p><b>How do I find a Facebook Page ID without login?</b><p>Paste the page or profile URL into the tool above — no login is needed for this tool — and copy the numeric ID. If Facebook hides the ID, use the manual steps on this page.</p><b>What is the difference between a Facebook username and a numeric ID?</b><p>The username is the readable name in the profile or page URL, and it can be changed. The numeric ID is the long number behind it, assigned when the account or page was created, and it never changes. Integrations usually ask for the numeric ID because it stays valid after a username change.</p></div>
-  <div class="reltools"><h3>Related tools</h3><div class="links"><a href="/website-page-snooper/">Website Page Snooper</a><a href="/open-graph-generator/">Open Graph Generator</a><a href="/is-it-down/">Is It Down</a><a href="/dns-checker/">DNS Checker</a></div></div>
+  <p class="hub-link"><a href="/website-tools/">Explore related tools in Website Management & Tracking Tools</a></p>
+<div class="reltools"><h3>Related tools</h3><div class="links"><a href="/website-page-snooper/">Website Page Snooper</a><a href="/open-graph-generator/">Open Graph Generator</a><a href="/is-it-down/">Is It Down</a><a href="/dns-checker/">DNS Checker</a></div></div>
 </article>
 
 
@@ -2985,6 +2987,22 @@ async function bvWaybackClosest(url){
     ['fbId','fbType','fbMethod','fbConf'].forEach(function(id){document.getElementById(id).textContent='—';});
     document.getElementById('fbOut').innerHTML='';
     say('',true);
+  });
+})();
+</script>
+<script>
+(function(){
+  var values={"fbUrl": "https://www.facebook.com/facebook"};
+  var btn=document.getElementById("bvTrySample");
+  if(!btn)return;
+  btn.addEventListener("click",function(){
+    Object.keys(values).forEach(function(id){
+      var el=document.getElementById(id);
+      if(!el)return;
+      el.value=values[id];
+      el.dispatchEvent(new Event("input",{bubbles:true}));
+      el.dispatchEvent(new Event("change",{bubbles:true}));
+    });
   });
 })();
 </script>

@@ -656,6 +656,7 @@ nav.main a{padding:8px 10px;font-size:13.5px}
     <input id="kdKw" type="text" placeholder="free pdf tools" value="free pdf tools" /></div>
     <div class="btnrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
       <button class="btn primary" id="kdRun" type="button">Check difficulty</button>
+      <button class="btn" id="bvTrySample" type="button">Try Sample</button>
       <button class="btn danger" id="kdClear" type="button">Clear</button>
     </div>
     <div class="stat-grid">
@@ -695,7 +696,8 @@ nav.main a{padding:8px 10px;font-size:13.5px}
   <h3>Features offered</h3><ul><li>Estimated 0–100 difficulty score for any keyword</li><li>Full formula shown, with both inputs and their points</li><li>Related keyword suggestions listed alongside</li><li>Honest when an input cannot be measured — no invented numbers</li><li>No sign-up, no watermark, no daily limit</li></ul>
   <h3>Frequently asked questions</h3>
     <div class="faq"><b>Why does the result count say Not measured?</b><p>The web search behind this tool needs free Google Custom Search keys, which are not set yet. Until they are, that input cannot be counted — and the page says so instead of inventing a number.</p><b>Does a high score mean I can never rank?</b><p>No. It means the keyword is heavily contested. A strong, focused page can still rank — it just takes more time and better content.</p><b>Is an Easy keyword always worth targeting?</b><p>Only if it matches your page and brings the right visitors. An easy keyword with no searchers behind it is worthless.</p><b>How is this different from paid difficulty tools?</b><p>Paid tools also weigh the link strength of the pages already ranking. This free estimate measures competition volume only — a useful first filter.</p><b>Can I compare two keywords?</b><p>Yes — run each one and compare the scores. Pick the easiest keyword that still matches your page.</p><b>Do scores change over time?</b><p>Yes. New content is published constantly, so re-check a keyword after a few weeks if the decision matters.</p><b>How do I gauge keyword difficulty?</b><p>Run the keyword through the checker above for a 0-100 score, then open the top search results yourself. The score measures how much content competes; your own look at the ranking pages tells you how strong that competition is.</p><b>What is a good keyword difficulty score?</b><p>For a new site, under 30 (Easy) is the best place to start, and 30 to 54 (Medium) is beatable with a strong, focused page. Scores of 55 and above are better left until the site has more authority.</p><b>Is the keyword difficulty checker free?</b><p>Yes — free, no sign-up, no watermark and no daily limit. You can check as many keywords as you like.</p><b>Does an Easy score guarantee I will rank number one?</b><p>No. The score only measures how much content competes for the keyword — it does not measure how strong the pages already ranking are, and it says nothing about your page. An Easy keyword is a good place to start, but you still need a focused, useful page to rank.</p><b>How many keywords can I check at once?</b><p>One at a time — type a keyword, click Check difficulty, and compare scores by running each keyword in turn. Pick the easiest keyword that still matches your page.</p><b>How do I check keyword difficulty with this tool?</b><p>Type the keyword into the tool above and read the 0–100 score: low means easier, high means harder. The score is an estimate from public result and suggestion counts, not a Moz or Ahrefs figure.</p><b>What keyword difficulty score should a new website target?</b><p>Start with Easy keywords — under 30 on this checker — especially longer, specific phrases. Scores of 30 to 54 are possible with clearly better content. At 55 or more, established sites usually dominate, so a new page is better spent on an easier phrase first.</p><b>What is keyword difficulty?</b><p>Keyword difficulty estimates how hard it would be for a new page to rank on the first page of Google for that phrase, based on the strength of the pages already ranking. This checker gives an estimated 0-100 score from public result and suggestion counts: under 30 is Easy, 30-54 Medium, 55 or more Hard. It is an estimate, not a promise — easy keywords still need genuinely useful content, and links from real sites, which you can sample with the <a href="/backlink-checker/">backlink checker</a>, remain part of ranking.</p></div>
-  <div class="reltools"><h3>Related tools</h3><div class="links"><a href="/keyword-position-checker/">Keyword Position Checker</a><a href="/keyword-research/">Keyword Research</a><a href="/keyword-density-checker/">Keyword Density Checker</a><a href="/seo-score-checker/">SEO Score Checker</a></div></div>
+  <p class="hub-link"><a href="/seo-domain-tools/">More free tools: SEO & Domain Tools</a></p>
+<div class="reltools"><h3>Related tools</h3><div class="links"><a href="/keyword-position-checker/">Keyword Position Checker</a><a href="/keyword-research/">Keyword Research</a><a href="/keyword-density-checker/">Keyword Density Checker</a><a href="/seo-score-checker/">SEO Score Checker</a></div></div>
 </article>
 
 
@@ -3235,6 +3237,22 @@ function bvValidDomain(v){
     ['kdScore','kdResults','kdSugg','kdLevel'].forEach(function(id){document.getElementById(id).textContent='—';});
     document.getElementById('kdOut').innerHTML='';
     say('',true);
+  });
+})();
+</script>
+<script>
+(function(){
+  var values={"kdKw": "free grammar checker online"};
+  var btn=document.getElementById("bvTrySample");
+  if(!btn)return;
+  btn.addEventListener("click",function(){
+    Object.keys(values).forEach(function(id){
+      var el=document.getElementById(id);
+      if(!el)return;
+      el.value=values[id];
+      el.dispatchEvent(new Event("input",{bubbles:true}));
+      el.dispatchEvent(new Event("change",{bubbles:true}));
+    });
   });
 })();
 </script>

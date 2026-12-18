@@ -165,3 +165,13 @@
 - [Contact](https://belvoriaoutlet.shop/contact/): Contact Belvoria Outlet by email at belvoriaoutlet.shop@gmail.com.
 - [Privacy Policy](https://belvoriaoutlet.shop/privacy/): Tools run in your browser; files are never uploaded, stored or shared.
 - [Terms & Conditions](https://belvoriaoutlet.shop/terms/): All tools are free to use, provided as-is.
+
+## Guides
+
+- [Belvoria Guides](https://belvoriaoutlet.shop/guides/): Step-by-step workflows with free tools.
+- [How to Compress a PDF to an Exact Size (100KB, 1MB) Without Ruining It](https://belvoriaoutlet.shop/guides/compress-pdf-to-exact-size/): A practical guide to shrinking a PDF to an exact size limit for job portals, university submissions and email — with a worked example and quality checks.
+- [How to Compress an Image for Online Forms (20KB, 50KB, 100KB) and Keep It Sharp](https://belvoriaoutlet.shop/guides/compress-image-for-forms/): Exam and government forms reject photos over strict KB limits. Learn the crop-resize-compress order that keeps faces and text readable at 20KB, 50KB and 100KB.
+- [Website Launch Checklist: 7 Free Checks Before You Publish (and What to Fix First)](https://belvoriaoutlet.shop/guides/check-website-before-launch/): A calm, ordered pre-launch routine: availability, redirects, speed, mobile layout, meta tags, robots.txt, sitemap and indexing — with honest limits for each check.
+- [Freelancer Invoice Guide: What to Include, Which Currency, and How to Send It as a PDF](https://belvoriaoutlet.shop/guides/freelancer-invoice-guide/): A complete freelancer invoicing workflow: required fields, US dollar defaults, converting for international clients, payment terms, and sending a layout-proof PDF.
+- [Proofread, Paraphrase and Cite: A Student Workflow That Keeps Your Work Your Own](https://belvoriaoutlet.shop/guides/proofread-and-cite/): How to use a grammar checker, rule-based paraphrasing tool, summarizer and citation generator to improve your own writing — and where the honesty lines are.
+- [QR Codes That Keep Working: Design, Print Size, and Safety Checks](https://belvoriaoutlet.shop/guides/qr-codes-safely/): How to create QR codes for menus, Wi-Fi, posters and business cards that scan first time, never expire, and do not send people somewhere unsafe.

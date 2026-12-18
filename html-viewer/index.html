@@ -423,7 +423,7 @@ async function bvFetchHtml(url){
 /* Belvoria Batch 4 — HTML Viewer */
 (function(){
   function say(m,ok){msg('hvMsg',m,ok);}
-  var SAMPLE='<!DOCTYPE html>\n<html>\n<head><title>Sample page</title></head>\n<body style="font-family:sans-serif;padding:20px">\n  <h1 style="color:#2563eb">Hello, world!</h1>\n  <p>This is a paragraph with <b>bold</b> text.</p>\n  <button onclick="document.getElementById(\'out\').textContent=\'Button clicked!\'">Click me</button>\n  <p id="out"></p>\n</body>\n</html>';
+  var SAMPLE='<!DOCTYPE html>\n<html>\n<head><title>Sample page</title></head>\n<body style="font-family:sans-serif;padding:20px">\n  <p style="color:#2563eb;font-size:2em;font-weight:700;margin:0.67em 0">Hello, world!</p>\n  <p>This is a paragraph with <b>bold</b> text.</p>\n  <button onclick="document.getElementById(\'out\').textContent=\'Button clicked!\'">Click me</button>\n  <p id="out"></p>\n</body>\n</html>';
   function render(code){
     var lines=code.split('\n');
     document.getElementById('hvNums').textContent=lines.map(function(_,i){return i+1;}).join('\n');

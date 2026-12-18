@@ -586,7 +586,7 @@ What is inside the .ico file?Three PNG images — 16, 32 and 48 px — packed in
 How do I add the favicon to my website?Put favicon.ico at your site root, or add <link rel="icon" href="/favicon.ico"> inside your page head.
 Why does my old favicon still show?Browsers cache favicons for a long time. Hard-refresh with Ctrl+F5 or check in a private window.
 Is my image uploaded to a server?No. Everything is generated locally in your browser.
-Can I use a PNG as a favicon?Yes — modern browsers accept a PNG favicon linked with <link rel="icon" type="image/png" href="/favicon.png">. An .ico is still the safer choice, because it works in every browser and holds three sizes in one file.
+Can I use a PNG as a favicon?Yes — modern browsers accept a PNG favicon linked with <link rel="icon" type="image/png" href="/assets/favicon.png">. An .ico is still the safer choice, because it works in every browser and holds three sizes in one file.
 What size should a favicon be?16 px is the size browsers show in tabs, 32 px covers Retina tabs and shortcuts, and 48 px covers Windows shortcuts. This tool packs all three into one .ico, so you do not need to choose.
 Do I need an SVG favicon too?Not for most sites. An SVG favicon stays sharp at any size, but older browsers ignore it and an .ico already covers every browser. Add an SVG only if your logo is simple enough to look good as pure vector shapes.
 Is this favicon generator online free?Yes — 100% free, no sign-up and no daily limit. Your image never leaves your browser.
@@ -615,7 +615,7 @@ Q: Is my image uploaded to a server?
 A: No. Everything is generated locally in your browser.
 
 Q: Can I use a PNG as a favicon?
-A: Yes — modern browsers accept a PNG favicon linked with &lt;link rel="icon" type="image/png" href="/favicon.png"&gt;. An .ico is still the safer choice, because it works in every browser and holds three sizes in one file.
+A: Yes — modern browsers accept a PNG favicon linked with &lt;link rel="icon" type="image/png" href="/assets/favicon.png"&gt;. An .ico is still the safer choice, because it works in every browser and holds three sizes in one file.
 
 Q: What size should a favicon be?
 A: 16 px is the size browsers show in tabs, 32 px covers Retina tabs and shortcuts, and 48 px covers Windows shortcuts. This tool packs all three into one .ico, so you do not need to choose.

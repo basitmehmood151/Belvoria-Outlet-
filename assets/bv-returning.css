@@ -1,0 +1,15 @@
+/* Belvoria returning-visitor helpers (phase13) */
+.bv-return{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 4px}
+.bv-return button{appearance:none;border:1px solid #2563eb;background:#fff;color:#2563eb;
+ border-radius:999px;padding:7px 14px;font:inherit;font-size:.92rem;cursor:pointer}
+.bv-return button:hover{background:#eff6ff}
+.bv-return button[aria-pressed="true"]{background:#2563eb;color:#fff}
+.bv-return .bv-hint{font-size:.88rem;color:#475569}
+.bv-yours{margin:0 0 8px}
+.bv-yours h2{margin-bottom:4px}
+.bv-yours p{color:#475569;margin:0 0 10px}
+.bv-yours .bv-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.bv-yours .bv-row a{display:inline-block;border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;
+ border-radius:999px;padding:7px 14px;text-decoration:none;font-size:.95rem}
+.bv-yours .bv-row a:hover{background:#dbeafe}
+.bv-yours h3{margin:10px 0 6px;font-size:1rem}

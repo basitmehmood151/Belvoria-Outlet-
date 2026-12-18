@@ -1,6 +1,6 @@
 # Belvoria Outlet
 
-> Belvoria Outlet offers 109 free online tools in 16 categories — AI tools, image editing, PDF tools, text tools, SEO and website tools, calculators and more. No sign-up, no watermark. File-processing tools run entirely in your browser: your files are processed locally and are never uploaded to a server.
+> Belvoria Outlet offers 100+ free online tools in 16 categories — AI tools, image editing, PDF tools, text tools, SEO and website tools, calculators and more. No sign-up, no watermark. File-processing tools run entirely in your browser: your files are processed locally and are never uploaded to a server.
 
 ## AI Tools
 

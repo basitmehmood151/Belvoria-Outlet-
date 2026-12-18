@@ -23,7 +23,6 @@
 - [Reverse Image Search](https://belvoriaoutlet.shop/reverse-image-search/): Image details + hash + Lens / TinEye / Bing links.
 - [Face Shape Detector](https://belvoriaoutlet.shop/face-shape-detector/): Measure your face shape from a photo.
 - [AI Image Detector](https://belvoriaoutlet.shop/ai-image-detector/): Evidence-based likelihood that an image is AI-made.
-- [Face Search](https://belvoriaoutlet.shop/face-search/): Detect faces in a photo, then search Lens / PimEyes.
 
 ## Online PDF Tools
 
@@ -94,8 +93,6 @@
 
 ## Other Tools
 
-- [Fake Name Generator](https://belvoriaoutlet.shop/fake-name-generator/): Random fictional names for testing and placeholders.
-- [Credit Card Generator](https://belvoriaoutlet.shop/credit-card-generator/): Luhn-valid TEST card numbers — testing only.
 
 ## Development Tools
 
@@ -131,7 +128,6 @@
 - [Mobile Friendly Test](https://belvoriaoutlet.shop/mobile-friendly-test/): Basic mobile-friendliness check for any URL.
 - [PTCL Speed Test](https://belvoriaoutlet.shop/ptcl-speed-test/): Download, upload and latency, measured live.
 - [Google Cache Checker](https://belvoriaoutlet.shop/google-cache-checker/): Latest Wayback snapshot for any URL (Google Cache is dead).
-- [Find Facebook ID](https://belvoriaoutlet.shop/find-facebook-id/): Extract a profile or page numeric ID, or the manual steps.
 - [What Is My Browser](https://belvoriaoutlet.shop/what-is-my-browser/): Your browser, version, IP and screen, read live.
 - [Is It Down](https://belvoriaoutlet.shop/is-it-down/): Down for everyone, or just for you?.
 
@@ -157,7 +153,6 @@
 ## BackLink Tools
 
 - [Backlink Checker](https://belvoriaoutlet.shop/backlink-checker/): Public-index sample of pages linking to a domain.
-- [Backlink Maker](https://belvoriaoutlet.shop/backlink-maker/): A personalised backlink plan — not fake links.
 
 ## About
 

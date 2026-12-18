@@ -1831,7 +1831,6 @@ A: Upload the image above and click Analyse image. The tool reads its metadata a
 Q: What are the signs of an AI-generated image?
 A: Common signs are odd hands and fingers, garbled or misspelled text, warped backgrounds, too-perfect skin, and no camera EXIF data. No single sign proves anything - check several together, and check the source of the image too.
 
-### [Belvoria Face Search](https://belvoriaoutlet.shop/face-search/)
 
 Free face search helper: upload a photo to see its details and detect faces in your browser, then search Google Lens, PimEyes or TinEye with one click.
 
@@ -7368,7 +7367,6 @@ A: Because minutes are base-60: 45 minutes is 0.75 of an hour, so 1:45 is 1.75 d
 
 ## Other Tools
 
-### [Belvoria Fake Name Generator](https://belvoriaoutlet.shop/fake-name-generator/)
 
 Free fake name generator: random realistic fictional names for testing, placeholders and sample data. US, UK, Pakistan and India name lists.
 
@@ -7478,7 +7476,6 @@ A: Yes — that is their main purpose. Use them to fill test databases, signup f
 Q: Is anything I generate stored?
 A: No. Generation runs entirely in your browser and nothing is sent anywhere.
 
-### [Belvoria Credit Card Generator](https://belvoriaoutlet.shop/credit-card-generator/)
 
 Free credit card number generator: Luhn-valid TEST numbers for Visa, Mastercard, Amex and Discover — testing only, never real cards.
 
@@ -10159,7 +10156,6 @@ A: It depends on the page. Popular pages are archived every few days; a small bl
 Q: Can I see a deleted website in the archive?
 A: Often, yes — if the Wayback Machine saved it before it was deleted, the snapshots stay available. Search web.archive.org for the old address and pick the snapshot date you want.
 
-### [Belvoria Find Facebook ID](https://belvoriaoutlet.shop/find-facebook-id/)
 
 Free Facebook ID lookup: find the numeric ID of any profile or page from its URL — or follow the exact manual steps when it is hidden. No sign-up.
 
@@ -12035,7 +12031,6 @@ A: A free inbound link checker shows a sample of the links pointing to a website
 Q: Can this broken backlink checker tell me if a link is broken?
 A: Not directly. This tool shows a public-index sample of pages that link to a domain; it does not test whether each link still works. To find a broken backlink, open the sample pages and follow the links to your domain — if the page they point to is gone or returns a 404, the link is broken. Restore the page or set up a redirect so the link keeps working.
 
-### [Belvoria Backlink Maker](https://belvoriaoutlet.shop/backlink-maker/)
 
 Get a free personalised backlink plan for your website — real, honest steps to earn backlinks. No sign-up, no fake promises.
 

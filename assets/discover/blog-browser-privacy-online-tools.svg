@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Browser Privacy With Online Tools: What Sites Can See">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#1a1a40"/><stop offset="1" stop-color="#2e2a72"/>
+</linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<circle cx="1080" cy="60" r="240" fill="#6c63ff" opacity="0.22"/>
+<circle cx="1150" cy="560" r="180" fill="#6c63ff" opacity="0.16"/>
+<rect x="0" y="606" width="1200" height="24" fill="#6c63ff"/>
+<text x="80" y="92" font-family="Manrope, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="6" fill="#ffd166">BELVORIA TOOLS</text>
+<rect x="80" y="118" width="72" height="6" rx="3" fill="#ffd166"/>
+<text x="80" y="168" font-family="Manrope, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="3" fill="#cfe1ff">ONLINE SECURITY &amp; PRIVACY</text>
+<text x="80" y="242" font-family="Manrope, Arial, sans-serif" font-size="62" font-weight="800" fill="#ffffff"><tspan x="80" dy="0">Browser Privacy With</tspan><tspan x="80" dy="73">Online Tools: What Sites</tspan><tspan x="80" dy="73">Can See</tspan></text>
+<text x="80" y="562" font-family="Manrope, Arial, sans-serif" font-size="27" font-weight="600" fill="#cfe1ff">belvoriaoutlet.shop &#183; 100+ free tools, no sign-up</text>
+</svg>

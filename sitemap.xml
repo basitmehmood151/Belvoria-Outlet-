@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://belvoriaoutlet.shop/</loc>
     <lastmod>2026-12-18</lastmod>
@@ -58,59 +58,73 @@
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/blog/ai-agents-small-business/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-ai-agents-small-business.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/blog/ai-detectors-what-scores-mean/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-ai-detectors-what-scores-mean.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/blog/backlinks-quality-over-quantity/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-backlinks-quality-over-quantity.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/blog/browser-privacy-online-tools/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-browser-privacy-online-tools.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/blog/check-domain-before-buying/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-check-domain-before-buying.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/blog/image-compression-website-speed/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-image-compression-website-speed.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/blog/image-formats-jpg-png-webp/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-image-formats-jpg-png-webp.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/blog/invoice-payment-terms-freelancers/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-invoice-payment-terms-freelancers.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/blog/keyword-research-beginners/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-keyword-research-beginners.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/blog/meta-tags-open-graph-guide/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-meta-tags-open-graph-guide.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/blog/ocr-scanned-documents-guide/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-ocr-scanned-documents-guide.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/blog/pdf-conversion-preserve-layout/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-pdf-conversion-preserve-layout.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/blog/website-speed-basics/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-website-speed-basics.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/blog/youtube-thumbnails-that-earn-clicks/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-youtube-thumbnails-that-earn-clicks.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/bulk-domain-rating-checker/</loc>
@@ -254,27 +268,33 @@
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/guides/check-website-before-launch/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/guides-check-website-before-launch.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/guides/compress-image-for-forms/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/guides-compress-image-for-forms.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/guides/compress-pdf-to-exact-size/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/guides-compress-pdf-to-exact-size.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/guides/freelancer-invoice-guide/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/guides-freelancer-invoice-guide.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/guides/proofread-and-cite/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/guides-proofread-and-cite.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/guides/qr-codes-safely/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/guides-qr-codes-safely.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://belvoriaoutlet.shop/hours-calculator/</loc>
@@ -560,4 +580,6 @@
     <loc>https://belvoriaoutlet.shop/youtube-thumbnail-maker/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
-<url><loc>https://belvoriaoutlet.shop/blog/check-website-before-trusting-it/</loc><lastmod>2026-12-18</lastmod></url><url><loc>https://belvoriaoutlet.shop/blog/compress-assignment-pdfs-photos-readable/</loc><lastmod>2026-12-18</lastmod></url></urlset>
+<url><loc>https://belvoriaoutlet.shop/blog/check-website-before-trusting-it/</loc><lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-check-website-before-trusting-it.svg</image:loc></image:image></url><url><loc>https://belvoriaoutlet.shop/blog/compress-assignment-pdfs-photos-readable/</loc><lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/discover/blog-compress-assignment-pdfs-photos-readable.svg</image:loc></image:image></url></urlset>

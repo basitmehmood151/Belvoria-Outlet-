@@ -48,6 +48,8 @@
 - [Excel to PDF](https://belvoriaoutlet.shop/excel-to-pdf/): Convert a spreadsheet sheet into a PDF.
 - [PowerPoint to PDF](https://belvoriaoutlet.shop/powerpoint-to-pdf/): Convert presentation slides into a PDF.
 - [JPG To Word](https://belvoriaoutlet.shop/jpg-to-word/): OCR a JPG/PNG into a real .docx.
+- [EPUB Converter](https://belvoriaoutlet.shop/epub-converter/): Convert EPUB books to PDF and PDFs to EPUB ebooks.
+- [PDF to Excel Converter](https://belvoriaoutlet.shop/pdf-to-excel/): Extract PDF tables into an Excel XLSX spreadsheet.
 
 ## Creator Tools
 
@@ -83,10 +85,12 @@
 - [Image Translator](https://belvoriaoutlet.shop/image-translator/): OCR a photo and translate its text.
 - [Compare Texts](https://belvoriaoutlet.shop/compare-texts/): Similarity %, added/removed words, line diff.
 - [Upside Down Text Generator](https://belvoriaoutlet.shop/upside-down-text-generator/): Flip text upside down or write it backwards.
+- [Word Combiner](https://belvoriaoutlet.shop/word-combiner/): Merge two word lists into combinations, usernames and names.
 
 ## Finance Tools
 
 - [Universal Currency Converter](https://belvoriaoutlet.shop/currency-converter/): Convert between 150+ world currencies with live rates — built for invoices, quotes and client payments.
+- [Finance Calculator](https://belvoriaoutlet.shop/finance-calculator/): Loan, compound interest, EPS, PayPal fee and LTV in one calculator.
 
 ## Online Calculators
 

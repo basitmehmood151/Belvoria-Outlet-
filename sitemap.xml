@@ -721,4 +721,32 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://belvoriaoutlet.shop/finance-calculator/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/tools/finance-calculator.svg</image:loc></image:image>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://belvoriaoutlet.shop/epub-converter/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/tools/epub-converter.svg</image:loc></image:image>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://belvoriaoutlet.shop/pdf-to-excel/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/tools/pdf-to-excel.svg</image:loc></image:image>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://belvoriaoutlet.shop/word-combiner/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image><image:loc>https://belvoriaoutlet.shop/assets/tools/word-combiner.svg</image:loc></image:image>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

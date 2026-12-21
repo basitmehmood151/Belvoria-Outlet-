@@ -4722,6 +4722,8 @@ How to use (How to use the Belvoria Case Converter):
 Guide: Case Converter: Uppercase, Lowercase, Title Case &amp; Sentence Case
 
 Updated November 2026 · Guide
+- [Compare Texts](https://belvoriaoutlet.shop/compare-texts/): Similarity %, added/removed words, line diff.
+- [Upside Down Text Generator](https://belvoriaoutlet.shop/upside-down-text-generator/): Flip text upside down or write it backwards.
 
 ## Case Converter: Uppercase, Lowercase, Title Case & Sentence Case
 
@@ -7059,6 +7061,8 @@ How to use (How to use the Belvoria Age Calculator):
 Guide: Age Calculator: Your Exact Age in Years, Months and Days
 
 Updated November 2026 · Guide
+- [Roman Numeral Converter](https://belvoriaoutlet.shop/roman-numeral-converter/): Numbers to Roman numerals, dates included.
+- [Percentage Calculator](https://belvoriaoutlet.shop/percentage-calculator/): Percent, discount and GST/VAT in five currencies.
 
 ## Age Calculator: Your Exact Age in Years, Months and Days
 
@@ -7277,6 +7281,7 @@ How to use (How to use the Belvoria JSON Viewer):
 Guide: JSON Viewer: How to Format, Validate and Explore JSON
 
 Updated November 2026 · Guide
+- [Number Base Converter](https://belvoriaoutlet.shop/number-base-converter/): Hex, decimal, binary, octal and ASCII in one converter.
 
 ## JSON Viewer: How to Format, Validate and Explore JSON
 

@@ -81,6 +81,8 @@
 - [Image To Text Converter](https://belvoriaoutlet.shop/image-to-text/): Read text out of any image with OCR.
 - [OCR](https://belvoriaoutlet.shop/ocr/): Batch OCR for images and whole PDFs.
 - [Image Translator](https://belvoriaoutlet.shop/image-translator/): OCR a photo and translate its text.
+- [Compare Texts](https://belvoriaoutlet.shop/compare-texts/): Similarity %, added/removed words, line diff.
+- [Upside Down Text Generator](https://belvoriaoutlet.shop/upside-down-text-generator/): Flip text upside down or write it backwards.
 
 ## Finance Tools
 
@@ -90,6 +92,8 @@
 
 - [Age Calculator](https://belvoriaoutlet.shop/age-calculator/): Exact age in years, months and days + next birthday.
 - [Hours Calculator](https://belvoriaoutlet.shop/hours-calculator/): Add durations or find hours between two times.
+- [Roman Numeral Converter](https://belvoriaoutlet.shop/roman-numeral-converter/): Numbers to Roman numerals, dates included.
+- [Percentage Calculator](https://belvoriaoutlet.shop/percentage-calculator/): Percent, discount and GST/VAT in five currencies.
 
 ## Other Tools
 
@@ -98,6 +102,7 @@
 
 - [JSON Viewer](https://belvoriaoutlet.shop/json-viewer/): Validate, pretty-print and explore JSON as a tree.
 - [HTML Viewer](https://belvoriaoutlet.shop/html-viewer/): Render HTML live in a sandboxed preview.
+- [Number Base Converter](https://belvoriaoutlet.shop/number-base-converter/): Hex, decimal, binary, octal and ASCII in one converter.
 
 ## Meta Tags Tools
 
